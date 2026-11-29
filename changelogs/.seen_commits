@@ -1976,3 +1976,6 @@ packages_services_OmniJaws::OmniJaws: Read feels-like temperature from MET Norwa
 system_sepolicy::sepolicy: Add an attribute for core domains that read pstore
 packages_apps_LMOSystemUIClock::clock: Remove Sixtyfour
 device_evolution_sepolicy::sepolicy: Label ro.evolution.* and ro.modversion properties
+vendor_evolution::backuptool: Fix a typo
+packages_apps_SystemUIClocks::clocks: Ship the LMO clocks in the Words plugin package
+packages_apps_Settings::Settings: Link OmniJawsClient library

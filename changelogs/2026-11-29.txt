@@ -1,0 +1,5 @@
+Notable ROM changes 11/29:
+==============================
+backuptool: Fix a typo
+clocks: Ship the LMO clocks in the Words plugin package
+Settings: Link OmniJawsClient library
