@@ -1979,3 +1979,17 @@ device_evolution_sepolicy::sepolicy: Label ro.evolution.* and ro.modversion prop
 vendor_evolution::backuptool: Fix a typo
 packages_apps_SystemUIClocks::clocks: Ship the LMO clocks in the Words plugin package
 packages_apps_Settings::Settings: Link OmniJawsClient library
+packages_apps_Evolver::Evolver: Drop the custom clock weather toggle
+packages_apps_Evolver::Evolver: DynamicBar: Add lyrics settings
+packages_apps_Evolver::Evolver: Use OmniJawsClient library
+packages_apps_Evolver::Evolver: TrickyStore: Show keybox details for device RKP keyboxes
+packages_apps_Evolver::Evolver: DynamicBar: Add card style option
+packages_apps_Evolver::Evolver: Add Blackhole screen off animation [2/2]
+packages_apps_Evolver::Evolver: TrickyStore: Add keybox details
+vendor_evolution::release: Enable enable_recents_window_blur
+vendor_evolution::kernel: Evaluate dtbo find at recipe run time
+packages_apps_Settings::Settings: Give lock screen show-viewed toggle a default title
+frameworks_opt_telephony::telephony: RILUtils: Skip empty addresses in data call results
+build_soong::fsgen: Don't glob for Make-built dtbo images
+vendor_extras::extras: fonts: Use google-sans-text as google-sans-flex fallback
+vendor_extras::extras: fonts: Update Google Sans

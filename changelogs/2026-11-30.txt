@@ -1,0 +1,16 @@
+Notable ROM changes 11/30:
+==============================
+Evolver: Drop the custom clock weather toggle
+Evolver: DynamicBar: Add lyrics settings
+Evolver: Use OmniJawsClient library
+Evolver: TrickyStore: Show keybox details for device RKP keyboxes
+Evolver: DynamicBar: Add card style option
+Evolver: Add Blackhole screen off animation [2/2]
+Evolver: TrickyStore: Add keybox details
+release: Enable enable_recents_window_blur
+kernel: Evaluate dtbo find at recipe run time
+Settings: Give lock screen show-viewed toggle a default title
+telephony: RILUtils: Skip empty addresses in data call results
+fsgen: Don't glob for Make-built dtbo images
+extras: fonts: Use google-sans-text as google-sans-flex fallback
+extras: fonts: Update Google Sans
