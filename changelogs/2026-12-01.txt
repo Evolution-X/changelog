@@ -1,0 +1,10 @@
+Notable ROM changes 12/01:
+==============================
+Settings: Store clipboard auto clear settings in Settings.Secure
+sdk: ConnectionSettings: Only enable data on default subscription
+sdk: Add Android TV shortcut key actions
+LineageSettingsProvider: Notify key URI on delete
+LineageParts: atv: Allow remapping shortcut keys
+manifest: Track vendor/st/opensource/keymaster
+manifest: Fork system/zygote
+config: Build GameSpace, AxSandbox, OmniStyle, OmniJaws

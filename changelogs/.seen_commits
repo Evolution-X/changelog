@@ -1993,3 +1993,11 @@ frameworks_opt_telephony::telephony: RILUtils: Skip empty addresses in data call
 build_soong::fsgen: Don't glob for Make-built dtbo images
 vendor_extras::extras: fonts: Use google-sans-text as google-sans-flex fallback
 vendor_extras::extras: fonts: Update Google Sans
+packages_apps_Settings::Settings: Store clipboard auto clear settings in Settings.Secure
+lineage-sdk::sdk: ConnectionSettings: Only enable data on default subscription
+lineage-sdk::sdk: Add Android TV shortcut key actions
+lineage-sdk::LineageSettingsProvider: Notify key URI on delete
+packages_apps_LineageParts::LineageParts: atv: Allow remapping shortcut keys
+manifest::manifest: Track vendor/st/opensource/keymaster
+manifest::manifest: Fork system/zygote
+vendor_evolution::config: Build GameSpace, AxSandbox, OmniStyle, OmniJaws

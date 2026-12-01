@@ -1,16 +1,10 @@
-Notable ROM changes 11/30:
+Notable ROM changes 12/01:
 ==============================
-Evolver: Drop the custom clock weather toggle
-Evolver: DynamicBar: Add lyrics settings
-Evolver: Use OmniJawsClient library
-Evolver: TrickyStore: Show keybox details for device RKP keyboxes
-Evolver: DynamicBar: Add card style option
-Evolver: Add Blackhole screen off animation [2/2]
-Evolver: TrickyStore: Add keybox details
-release: Enable enable_recents_window_blur
-kernel: Evaluate dtbo find at recipe run time
-Settings: Give lock screen show-viewed toggle a default title
-telephony: RILUtils: Skip empty addresses in data call results
-fsgen: Don't glob for Make-built dtbo images
-extras: fonts: Use google-sans-text as google-sans-flex fallback
-extras: fonts: Update Google Sans
+Settings: Store clipboard auto clear settings in Settings.Secure
+sdk: ConnectionSettings: Only enable data on default subscription
+sdk: Add Android TV shortcut key actions
+LineageSettingsProvider: Notify key URI on delete
+LineageParts: atv: Allow remapping shortcut keys
+manifest: Track vendor/st/opensource/keymaster
+manifest: Fork system/zygote
+config: Build GameSpace, AxSandbox, OmniStyle, OmniJaws
