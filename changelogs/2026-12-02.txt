@@ -1,0 +1,23 @@
+Notable ROM changes 12/02:
+==============================
+Evolver: QS panel style: Add the One UI style
+Evolver: QS panel style: Add the Harmony style
+Evolver: QS panel style: Add the MyUI style
+Evolver: Themes: Add the slider colors to the Liquid Glass page
+Evolver: Themes: Add the Lock screen glass part to the ColorOS experience
+Evolver: Dynamic Island: Remove the ColorOS style option
+Evolver: Themes: Add a live preview to the Liquid Glass page
+Evolver: Themes: Add the volume panel style page with a live preview
+Evolver: Themes: Add the Volume part to the ColorOS experience
+Evolver: Themes: Add the Shade part to the ColorOS experience
+Evolver: Themes: Add the ColorOS experience page
+Evolver: DynamicBar: Choose the lyrics translation language
+Evolver: DynamicBar: Add Dynamic Island mode toggle
+Evolver: Add open app key action
+Evolver: Add power menu, Circle to Search and silence call key actions
+Evolver: DynamicIsland: Add the status glow switch
+Evolver: DynamicIsland: Add lock screen and new event switches [2/2]
+Evolver: Lockscreen: Key clock styles by stable id
+Evolver: Lockscreen: Drop the Text clock style
+sdk: Add SIM PIN scramble layout setting
+Settings: Add option to scramble SIM PIN layout

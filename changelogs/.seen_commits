@@ -2001,3 +2001,24 @@ packages_apps_LineageParts::LineageParts: atv: Allow remapping shortcut keys
 manifest::manifest: Track vendor/st/opensource/keymaster
 manifest::manifest: Fork system/zygote
 vendor_evolution::config: Build GameSpace, AxSandbox, OmniStyle, OmniJaws
+packages_apps_Evolver::Evolver: QS panel style: Add the One UI style
+packages_apps_Evolver::Evolver: QS panel style: Add the Harmony style
+packages_apps_Evolver::Evolver: QS panel style: Add the MyUI style
+packages_apps_Evolver::Evolver: Themes: Add the slider colors to the Liquid Glass page
+packages_apps_Evolver::Evolver: Themes: Add the Lock screen glass part to the ColorOS experience
+packages_apps_Evolver::Evolver: Dynamic Island: Remove the ColorOS style option
+packages_apps_Evolver::Evolver: Themes: Add a live preview to the Liquid Glass page
+packages_apps_Evolver::Evolver: Themes: Add the volume panel style page with a live preview
+packages_apps_Evolver::Evolver: Themes: Add the Volume part to the ColorOS experience
+packages_apps_Evolver::Evolver: Themes: Add the Shade part to the ColorOS experience
+packages_apps_Evolver::Evolver: Themes: Add the ColorOS experience page
+packages_apps_Evolver::Evolver: DynamicBar: Choose the lyrics translation language
+packages_apps_Evolver::Evolver: DynamicBar: Add Dynamic Island mode toggle
+packages_apps_Evolver::Evolver: Add open app key action
+packages_apps_Evolver::Evolver: Add power menu, Circle to Search and silence call key actions
+packages_apps_Evolver::Evolver: DynamicIsland: Add the status glow switch
+packages_apps_Evolver::Evolver: DynamicIsland: Add lock screen and new event switches [2/2]
+packages_apps_Evolver::Evolver: Lockscreen: Key clock styles by stable id
+packages_apps_Evolver::Evolver: Lockscreen: Drop the Text clock style
+lineage-sdk::sdk: Add SIM PIN scramble layout setting
+packages_apps_Settings::Settings: Add option to scramble SIM PIN layout
