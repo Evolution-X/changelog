@@ -1,23 +1,24 @@
-Notable ROM changes 12/02:
+Notable ROM changes 12/04:
 ==============================
-Evolver: QS panel style: Add the One UI style
-Evolver: QS panel style: Add the Harmony style
-Evolver: QS panel style: Add the MyUI style
-Evolver: Themes: Add the slider colors to the Liquid Glass page
-Evolver: Themes: Add the Lock screen glass part to the ColorOS experience
-Evolver: Dynamic Island: Remove the ColorOS style option
-Evolver: Themes: Add a live preview to the Liquid Glass page
-Evolver: Themes: Add the volume panel style page with a live preview
-Evolver: Themes: Add the Volume part to the ColorOS experience
-Evolver: Themes: Add the Shade part to the ColorOS experience
-Evolver: Themes: Add the ColorOS experience page
-Evolver: DynamicBar: Choose the lyrics translation language
-Evolver: DynamicBar: Add Dynamic Island mode toggle
-Evolver: Add open app key action
-Evolver: Add power menu, Circle to Search and silence call key actions
-Evolver: DynamicIsland: Add the status glow switch
-Evolver: DynamicIsland: Add lock screen and new event switches [2/2]
-Evolver: Lockscreen: Key clock styles by stable id
-Evolver: Lockscreen: Drop the Text clock style
-sdk: Add SIM PIN scramble layout setting
-Settings: Add option to scramble SIM PIN layout
+Evolver: DynamicIsland: Drop the ColorOS style switch
+Revert "Evolver: QuickSettings: Bring back QS header clock styles"
+Evolver: Drop DeviceConfigSwitchPreference
+Evolver: Wrap content in full-height clock style previews
+Evolver: ColorOS experience: Add the mobile icons part
+Evolver: Tell the ColorOS glass style and the ColorOS shade apart
+Evolver: Dynamic Island: Lock the shade style of the shade cards
+Evolver: QS panel style: Offer the ColorOS shade with its panel
+Evolver: Themes: Follow SystemUI's rule for who owns the shade
+Evolver: Themes: Lock the shade style under Liquid Glass
+Evolver: DynamicIsland: Allow cards over the cutout and adjust their padding [2/2]
+Evolver: Preview the media seek bar styles in their picker
+Evolver: Add the media seek bar style picker
+Evolver: Quick settings: Add the shade blur switch
+Evolver: Add shade layout setting
+Evolver: ColorOS experience: Add the Dynamic Island part
+SettingsGoogle: Store face down detection in a system setting
+atv: system_ext: Dontaudit Netflix relabeling its app data
+Settings: Store face down detection in a system setting
+Settings: deviceinfo: Clean up the displayed device name
+Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
+version: Uprev to 12.5

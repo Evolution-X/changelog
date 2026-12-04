@@ -2022,3 +2022,25 @@ packages_apps_Evolver::Evolver: Lockscreen: Key clock styles by stable id
 packages_apps_Evolver::Evolver: Lockscreen: Drop the Text clock style
 lineage-sdk::sdk: Add SIM PIN scramble layout setting
 packages_apps_Settings::Settings: Add option to scramble SIM PIN layout
+packages_apps_Evolver::Evolver: DynamicIsland: Drop the ColorOS style switch
+packages_apps_Evolver::Revert "Evolver: QuickSettings: Bring back QS header clock styles"
+packages_apps_Evolver::Evolver: Drop DeviceConfigSwitchPreference
+packages_apps_Evolver::Evolver: Wrap content in full-height clock style previews
+packages_apps_Evolver::Evolver: ColorOS experience: Add the mobile icons part
+packages_apps_Evolver::Evolver: Tell the ColorOS glass style and the ColorOS shade apart
+packages_apps_Evolver::Evolver: Dynamic Island: Lock the shade style of the shade cards
+packages_apps_Evolver::Evolver: QS panel style: Offer the ColorOS shade with its panel
+packages_apps_Evolver::Evolver: Themes: Follow SystemUI's rule for who owns the shade
+packages_apps_Evolver::Evolver: Themes: Lock the shade style under Liquid Glass
+packages_apps_Evolver::Evolver: DynamicIsland: Allow cards over the cutout and adjust their padding [2/2]
+packages_apps_Evolver::Evolver: Preview the media seek bar styles in their picker
+packages_apps_Evolver::Evolver: Add the media seek bar style picker
+packages_apps_Evolver::Evolver: Quick settings: Add the shade blur switch
+packages_apps_Evolver::Evolver: Add shade layout setting
+packages_apps_Evolver::Evolver: ColorOS experience: Add the Dynamic Island part
+vendor_packages_SettingsGoogle::SettingsGoogle: Store face down detection in a system setting
+device_evolution_sepolicy::atv: system_ext: Dontaudit Netflix relabeling its app data
+packages_apps_Settings::Settings: Store face down detection in a system setting
+packages_apps_Settings::Settings: deviceinfo: Clean up the displayed device name
+packages_apps_Settings::Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
+vendor_evolution::version: Uprev to 12.5
