@@ -1,0 +1,25 @@
+Notable ROM changes 12/05:
+==============================
+add isLoggable check to overly verbose PrefCtrlListHelper log statement
+hide CameraExtensionsFallback toggle when it's a no-op
+fix footer formatting issue on App pinning screen
+delay activation button for device admin permission
+Navigate back when Private Space is locked while in configuration UI
+fix contacts access toggle in pairing dialog for BT hands-free devices
+Settings: stop logspill from ProcessStats
+Settings: Fix navbar showing when QS is expanded and collapsed
+fixup! Settings: Hide the nav bar during udfps fp enrolling
+Settings: Hide the nav bar during udfps fp enrolling
+Settings: Retain udfps overlay shown state on restoring activity
+Settings: Handle missing wallpaper picker
+LMOFreeform: Send task home instead of removing it on close
+LMOFreeform: Spring windows back on screen
+LMOFreeform: Restyle window header after Material 3 Expressive
+LMOFreeform: Use Material You color tokens for window frame
+LMOFreeform: Use dark colors for minimized window in dark theme
+LMOFreeform: Hide freeform windows while recents is shown
+LMOFreeform: Animate window out when its task goes away
+LMOFreeform: Bring touched freeform window to front
+LMOFreeform: Close windows into their app icon through the launcher
+LMOFreeform: Animate the whole window out when closing
+LMOFreeform: Clear stale IME requests on freeform display focus changes

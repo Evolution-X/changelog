@@ -2044,3 +2044,26 @@ packages_apps_Settings::Settings: Store face down detection in a system setting
 packages_apps_Settings::Settings: deviceinfo: Clean up the displayed device name
 packages_apps_Settings::Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
 vendor_evolution::version: Uprev to 12.5
+packages_apps_Settings::add isLoggable check to overly verbose PrefCtrlListHelper log statement
+packages_apps_Settings::hide CameraExtensionsFallback toggle when it's a no-op
+packages_apps_Settings::fix footer formatting issue on App pinning screen
+packages_apps_Settings::delay activation button for device admin permission
+packages_apps_Settings::Navigate back when Private Space is locked while in configuration UI
+packages_apps_Settings::fix contacts access toggle in pairing dialog for BT hands-free devices
+packages_apps_Settings::Settings: stop logspill from ProcessStats
+packages_apps_Settings::Settings: Fix navbar showing when QS is expanded and collapsed
+packages_apps_Settings::fixup! Settings: Hide the nav bar during udfps fp enrolling
+packages_apps_Settings::Settings: Hide the nav bar during udfps fp enrolling
+packages_apps_Settings::Settings: Retain udfps overlay shown state on restoring activity
+packages_apps_Settings::Settings: Handle missing wallpaper picker
+packages_apps_LMOFreeform::LMOFreeform: Send task home instead of removing it on close
+packages_apps_LMOFreeform::LMOFreeform: Spring windows back on screen
+packages_apps_LMOFreeform::LMOFreeform: Restyle window header after Material 3 Expressive
+packages_apps_LMOFreeform::LMOFreeform: Use Material You color tokens for window frame
+packages_apps_LMOFreeform::LMOFreeform: Use dark colors for minimized window in dark theme
+packages_apps_LMOFreeform::LMOFreeform: Hide freeform windows while recents is shown
+packages_apps_LMOFreeform::LMOFreeform: Animate window out when its task goes away
+packages_apps_LMOFreeform::LMOFreeform: Bring touched freeform window to front
+packages_apps_LMOFreeform::LMOFreeform: Close windows into their app icon through the launcher
+packages_apps_LMOFreeform::LMOFreeform: Animate the whole window out when closing
+packages_apps_LMOFreeform::LMOFreeform: Clear stale IME requests on freeform display focus changes

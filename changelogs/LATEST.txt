@@ -1,24 +1,25 @@
-Notable ROM changes 12/04:
+Notable ROM changes 12/05:
 ==============================
-Evolver: DynamicIsland: Drop the ColorOS style switch
-Revert "Evolver: QuickSettings: Bring back QS header clock styles"
-Evolver: Drop DeviceConfigSwitchPreference
-Evolver: Wrap content in full-height clock style previews
-Evolver: ColorOS experience: Add the mobile icons part
-Evolver: Tell the ColorOS glass style and the ColorOS shade apart
-Evolver: Dynamic Island: Lock the shade style of the shade cards
-Evolver: QS panel style: Offer the ColorOS shade with its panel
-Evolver: Themes: Follow SystemUI's rule for who owns the shade
-Evolver: Themes: Lock the shade style under Liquid Glass
-Evolver: DynamicIsland: Allow cards over the cutout and adjust their padding [2/2]
-Evolver: Preview the media seek bar styles in their picker
-Evolver: Add the media seek bar style picker
-Evolver: Quick settings: Add the shade blur switch
-Evolver: Add shade layout setting
-Evolver: ColorOS experience: Add the Dynamic Island part
-SettingsGoogle: Store face down detection in a system setting
-atv: system_ext: Dontaudit Netflix relabeling its app data
-Settings: Store face down detection in a system setting
-Settings: deviceinfo: Clean up the displayed device name
-Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
-version: Uprev to 12.5
+add isLoggable check to overly verbose PrefCtrlListHelper log statement
+hide CameraExtensionsFallback toggle when it's a no-op
+fix footer formatting issue on App pinning screen
+delay activation button for device admin permission
+Navigate back when Private Space is locked while in configuration UI
+fix contacts access toggle in pairing dialog for BT hands-free devices
+Settings: stop logspill from ProcessStats
+Settings: Fix navbar showing when QS is expanded and collapsed
+fixup! Settings: Hide the nav bar during udfps fp enrolling
+Settings: Hide the nav bar during udfps fp enrolling
+Settings: Retain udfps overlay shown state on restoring activity
+Settings: Handle missing wallpaper picker
+LMOFreeform: Send task home instead of removing it on close
+LMOFreeform: Spring windows back on screen
+LMOFreeform: Restyle window header after Material 3 Expressive
+LMOFreeform: Use Material You color tokens for window frame
+LMOFreeform: Use dark colors for minimized window in dark theme
+LMOFreeform: Hide freeform windows while recents is shown
+LMOFreeform: Animate window out when its task goes away
+LMOFreeform: Bring touched freeform window to front
+LMOFreeform: Close windows into their app icon through the launcher
+LMOFreeform: Animate the whole window out when closing
+LMOFreeform: Clear stale IME requests on freeform display focus changes
