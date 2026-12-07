@@ -2068,3 +2068,4 @@ packages_apps_LMOFreeform::LMOFreeform: Close windows into their app icon throug
 packages_apps_LMOFreeform::LMOFreeform: Animate the whole window out when closing
 packages_apps_LMOFreeform::LMOFreeform: Clear stale IME requests on freeform display focus changes
 packages_apps_Settings::Settings: Keep individual hotspot band choices visible
+frameworks_native::renderengine: Render full-screen blur backdrop at half resolution
