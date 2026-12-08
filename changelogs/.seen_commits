@@ -2069,3 +2069,9 @@ packages_apps_LMOFreeform::LMOFreeform: Animate the whole window out when closin
 packages_apps_LMOFreeform::LMOFreeform: Clear stale IME requests on freeform display focus changes
 packages_apps_Settings::Settings: Keep individual hotspot band choices visible
 frameworks_native::renderengine: Render full-screen blur backdrop at half resolution
+packages_apps_Evolver::Evolver: TrickyStore: Add keybox alerts switch
+packages_apps_Evolver::Evolver: Harden PIF and TrickyStore imports
+packages_apps_Evolver::Evolver: PlayIntegrityFix: Add channel picker and show Android version
+packages_modules_Bluetooth::a2dp: Cap AAC offload bit rate to the peer MTU
+vendor_packages_SystemUIGoogle::SystemUIGoogle: ambientmusic: place Now Playing above the sensor on non-Pixel UDFPS
+hardware_qcom_thermal::thermal-hal: Add ukee_specific skin thermal config using quiet_therm

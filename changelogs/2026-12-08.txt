@@ -1,0 +1,8 @@
+Notable ROM changes 12/08:
+==============================
+Evolver: TrickyStore: Add keybox alerts switch
+Evolver: Harden PIF and TrickyStore imports
+Evolver: PlayIntegrityFix: Add channel picker and show Android version
+a2dp: Cap AAC offload bit rate to the peer MTU
+SystemUIGoogle: ambientmusic: place Now Playing above the sensor on non-Pixel UDFPS
+thermal-hal: Add ukee_specific skin thermal config using quiet_therm
