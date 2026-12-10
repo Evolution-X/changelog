@@ -1,0 +1,4 @@
+Notable ROM changes 12/10:
+==============================
+Evolver: LockScreen: Add Create My Widget entry
+Settings: Keep LineagePreferenceLib PartInfo intact under R8

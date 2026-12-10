@@ -2075,3 +2075,5 @@ packages_apps_Evolver::Evolver: PlayIntegrityFix: Add channel picker and show An
 packages_modules_Bluetooth::a2dp: Cap AAC offload bit rate to the peer MTU
 vendor_packages_SystemUIGoogle::SystemUIGoogle: ambientmusic: place Now Playing above the sensor on non-Pixel UDFPS
 hardware_qcom_thermal::thermal-hal: Add ukee_specific skin thermal config using quiet_therm
+packages_apps_Evolver::Evolver: LockScreen: Add Create My Widget entry
+packages_apps_Settings::Settings: Keep LineagePreferenceLib PartInfo intact under R8
