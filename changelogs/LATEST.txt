@@ -1,4 +1,10 @@
-Notable ROM changes 12/10:
+Notable ROM changes 12/11:
 ==============================
-Evolver: LockScreen: Add Create My Widget entry
-Settings: Keep LineagePreferenceLib PartInfo intact under R8
+Evolver: DynamicIsland: Explain the side margin and popup background
+Evolver: Add a fluid motion switch for the Penguin island
+Evolver: Show Duck RKP refusals, retry delay and health
+sdk: Kill Trust onboarding screen
+LineageParts: Kill Trust onboarding screen
+keystore2: Add keybox certificate post-processor fallback
+common: private: Allow mediashell_app to read /proc/version
+renderengine: copy blur input for layers with blur regions

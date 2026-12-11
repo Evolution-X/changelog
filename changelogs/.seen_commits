@@ -2077,3 +2077,11 @@ vendor_packages_SystemUIGoogle::SystemUIGoogle: ambientmusic: place Now Playing 
 hardware_qcom_thermal::thermal-hal: Add ukee_specific skin thermal config using quiet_therm
 packages_apps_Evolver::Evolver: LockScreen: Add Create My Widget entry
 packages_apps_Settings::Settings: Keep LineagePreferenceLib PartInfo intact under R8
+packages_apps_Evolver::Evolver: DynamicIsland: Explain the side margin and popup background
+packages_apps_Evolver::Evolver: Add a fluid motion switch for the Penguin island
+packages_apps_Evolver::Evolver: Show Duck RKP refusals, retry delay and health
+lineage-sdk::sdk: Kill Trust onboarding screen
+packages_apps_LineageParts::LineageParts: Kill Trust onboarding screen
+system_security::keystore2: Add keybox certificate post-processor fallback
+device_evolution_sepolicy::common: private: Allow mediashell_app to read /proc/version
+frameworks_native::renderengine: copy blur input for layers with blur regions
