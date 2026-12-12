@@ -1,0 +1,22 @@
+Notable ROM changes 12/12:
+==============================
+Evolver: TrickyStore: Default auto-add new apps to off
+Evolver: StatusBar: Add an HD calling indicator style picker
+accessories: Add keyboard and stylus tiles
+accessories: Request Bluetooth when enabling a pen
+LineageParts: Initial accessories support
+lineage-sdk: Implement Lineage accessories service
+lineage-sdk: Include all AIDL source files
+sepolicy: common: Add rules for Lineage accessories AIDL and service
+fix(A11ySuW): Unintended sync between Display and Font size sliders
+feat(A11ySuW): Commit font size selection on SliderItem interaction
+chore(A11ySuW): Refactor FontSize touch flow into standalone
+feat(A11ySuW): Commit display size selection on SliderItem interaction
+chore(A11ySuW): Refactor DisplaySize touch flow into standalone
+codec2: client: Reject component interfaces without an IConfigurable
+GameSpace: Keep the running game's package in SessionService
+GameSpace: Route in-game calls through Telecom
+GameSpace: Derive the ringer overlay state from its view
+GameSpace: Drop dead code from CallListener
+keystore2: Keep the KeyMint error when software attestation is declined
+SettingsGoogle: Sync display settings

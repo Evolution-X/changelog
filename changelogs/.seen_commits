@@ -2085,3 +2085,23 @@ packages_apps_LineageParts::LineageParts: Kill Trust onboarding screen
 system_security::keystore2: Add keybox certificate post-processor fallback
 device_evolution_sepolicy::common: private: Allow mediashell_app to read /proc/version
 frameworks_native::renderengine: copy blur input for layers with blur regions
+packages_apps_Evolver::Evolver: TrickyStore: Default auto-add new apps to off
+packages_apps_Evolver::Evolver: StatusBar: Add an HD calling indicator style picker
+packages_apps_LineageParts::accessories: Add keyboard and stylus tiles
+packages_apps_LineageParts::accessories: Request Bluetooth when enabling a pen
+packages_apps_LineageParts::LineageParts: Initial accessories support
+lineage-sdk::lineage-sdk: Implement Lineage accessories service
+lineage-sdk::lineage-sdk: Include all AIDL source files
+device_evolution_sepolicy::sepolicy: common: Add rules for Lineage accessories AIDL and service
+packages_apps_Settings::fix(A11ySuW): Unintended sync between Display and Font size sliders
+packages_apps_Settings::feat(A11ySuW): Commit font size selection on SliderItem interaction
+packages_apps_Settings::chore(A11ySuW): Refactor FontSize touch flow into standalone
+packages_apps_Settings::feat(A11ySuW): Commit display size selection on SliderItem interaction
+packages_apps_Settings::chore(A11ySuW): Refactor DisplaySize touch flow into standalone
+frameworks_av::codec2: client: Reject component interfaces without an IConfigurable
+packages_apps_GameSpace::GameSpace: Keep the running game's package in SessionService
+packages_apps_GameSpace::GameSpace: Route in-game calls through Telecom
+packages_apps_GameSpace::GameSpace: Derive the ringer overlay state from its view
+packages_apps_GameSpace::GameSpace: Drop dead code from CallListener
+system_security::keystore2: Keep the KeyMint error when software attestation is declined
+vendor_packages_SettingsGoogle::SettingsGoogle: Sync display settings
