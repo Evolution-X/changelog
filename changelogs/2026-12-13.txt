@@ -1,0 +1,14 @@
+Notable ROM changes 12/13:
+==============================
+manifest: Switch to our forks for timezone updates
+Settings: Bind input setting observer to the main looper
+Settings: Allow injecting display tiles above refresh rate controls
+Remove pointless neverallow assertion
+Allow platform apps to read bluetooth_lea_prop
+Remove TestIsolatedAttributeConsistency.
+Remove TestIsolatedComputeAllowedPropertySubset
+sepolicy: Label SurfaceFlinger idle timer prop
+sepolicy: Label refresh rate overlay node prop
+sepolicy: Allow the trickystore keystore cert post-processor
+LineageParts: Keep lineage-sdk parcelables intact under R8
+lineage-sdk: Don't crash readers on skewed parcels

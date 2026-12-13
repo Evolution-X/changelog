@@ -2105,3 +2105,15 @@ packages_apps_GameSpace::GameSpace: Derive the ringer overlay state from its vie
 packages_apps_GameSpace::GameSpace: Drop dead code from CallListener
 system_security::keystore2: Keep the KeyMint error when software attestation is declined
 vendor_packages_SettingsGoogle::SettingsGoogle: Sync display settings
+manifest::manifest: Switch to our forks for timezone updates
+packages_apps_Settings::Settings: Bind input setting observer to the main looper
+packages_apps_Settings::Settings: Allow injecting display tiles above refresh rate controls
+system_sepolicy::Remove pointless neverallow assertion
+system_sepolicy::Allow platform apps to read bluetooth_lea_prop
+system_sepolicy::Remove TestIsolatedAttributeConsistency.
+system_sepolicy::Remove TestIsolatedComputeAllowedPropertySubset
+device_evolution_sepolicy::sepolicy: Label SurfaceFlinger idle timer prop
+device_evolution_sepolicy::sepolicy: Label refresh rate overlay node prop
+device_evolution_sepolicy::sepolicy: Allow the trickystore keystore cert post-processor
+packages_apps_LineageParts::LineageParts: Keep lineage-sdk parcelables intact under R8
+lineage-sdk::lineage-sdk: Don't crash readers on skewed parcels
