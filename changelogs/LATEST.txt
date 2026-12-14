@@ -1,14 +1,14 @@
-Notable ROM changes 12/13:
+Notable ROM changes 12/14:
 ==============================
-manifest: Switch to our forks for timezone updates
-Settings: Bind input setting observer to the main looper
-Settings: Allow injecting display tiles above refresh rate controls
-Remove pointless neverallow assertion
-Allow platform apps to read bluetooth_lea_prop
-Remove TestIsolatedAttributeConsistency.
-Remove TestIsolatedComputeAllowedPropertySubset
-sepolicy: Label SurfaceFlinger idle timer prop
-sepolicy: Label refresh rate overlay node prop
-sepolicy: Allow the trickystore keystore cert post-processor
-LineageParts: Keep lineage-sdk parcelables intact under R8
-lineage-sdk: Don't crash readers on skewed parcels
+Settings: Blur: Add tint and edge highlight controls
+surfaceflinger: Disable background blur when protected content is visible
+SurfaceFlinger: Allow disabling idle timer at runtime
+SurfaceFlinger: Drive refresh rate overlay from a kernel node
+AudioFlinger: Keep session effects aligned with spatializer buffers
+camera: only build offline proc client when needed
+camera: only check offline proc ABI sizes on 64-bit
+camera: harden media.offline service
+camera: add media.offline service for the Nothing Camera
+extras: ax_blur: Apply global blur tint and rim in BlurEngine
+keystore2: Serve broken-TEE software-fallback keys in software
+keystore2: Avoid RKP post-processing timing side-channel

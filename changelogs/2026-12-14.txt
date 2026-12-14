@@ -1,0 +1,14 @@
+Notable ROM changes 12/14:
+==============================
+Settings: Blur: Add tint and edge highlight controls
+surfaceflinger: Disable background blur when protected content is visible
+SurfaceFlinger: Allow disabling idle timer at runtime
+SurfaceFlinger: Drive refresh rate overlay from a kernel node
+AudioFlinger: Keep session effects aligned with spatializer buffers
+camera: only build offline proc client when needed
+camera: only check offline proc ABI sizes on 64-bit
+camera: harden media.offline service
+camera: add media.offline service for the Nothing Camera
+extras: ax_blur: Apply global blur tint and rim in BlurEngine
+keystore2: Serve broken-TEE software-fallback keys in software
+keystore2: Avoid RKP post-processing timing side-channel
