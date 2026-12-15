@@ -2129,3 +2129,8 @@ frameworks_av::camera: add media.offline service for the Nothing Camera
 vendor_extras::extras: ax_blur: Apply global blur tint and rim in BlurEngine
 system_security::keystore2: Serve broken-TEE software-fallback keys in software
 system_security::keystore2: Avoid RKP post-processing timing side-channel
+packages_apps_LineageParts::LineageParts: Move some battery lights defaults back to xml
+packages_apps_Settings::Settings: Hide unsupported 5 GHz hotspot speed option
+packages_apps_Evolver::Evolver: PlayIntegrityFix: Use the framework's profile order
+packages_apps_Evolver::Evolver: Add 9 more screen off animations
+hardware_interfaces::audio: Fix downmix type readback in the HIDL effect wrapper

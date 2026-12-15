@@ -1,0 +1,7 @@
+Notable ROM changes 12/15:
+==============================
+LineageParts: Move some battery lights defaults back to xml
+Settings: Hide unsupported 5 GHz hotspot speed option
+Evolver: PlayIntegrityFix: Use the framework's profile order
+Evolver: Add 9 more screen off animations
+audio: Fix downmix type readback in the HIDL effect wrapper
