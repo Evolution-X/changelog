@@ -2134,3 +2134,11 @@ packages_apps_Settings::Settings: Hide unsupported 5 GHz hotspot speed option
 packages_apps_Evolver::Evolver: PlayIntegrityFix: Use the framework's profile order
 packages_apps_Evolver::Evolver: Add 9 more screen off animations
 hardware_interfaces::audio: Fix downmix type readback in the HIDL effect wrapper
+vendor_evolution::vars: Update qcom tags
+packages_apps_GameSpace::New translations (#168)
+lineage-sdk::sdk: Kill Trust onboarding notification symbols
+packages_apps_LineageParts::LineageParts: Warn before disabling lock screen
+packages_apps_Evolver::Evolver: Add prop to make TrickyStore and PIF optional [4/5]
+device_evolution_sepolicy::sepolicy: Add prop to make TrickyStore and PIF optional [2/5]
+packages_modules_Bluetooth::Fix audio interrupts and session state corrupts when codec configuration bypass during streaming
+bionic::custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]

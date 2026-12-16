@@ -1,7 +1,10 @@
-Notable ROM changes 12/15:
+Notable ROM changes 12/16:
 ==============================
-LineageParts: Move some battery lights defaults back to xml
-Settings: Hide unsupported 5 GHz hotspot speed option
-Evolver: PlayIntegrityFix: Use the framework's profile order
-Evolver: Add 9 more screen off animations
-audio: Fix downmix type readback in the HIDL effect wrapper
+vars: Update qcom tags
+New translations (#168)
+sdk: Kill Trust onboarding notification symbols
+LineageParts: Warn before disabling lock screen
+Evolver: Add prop to make TrickyStore and PIF optional [4/5]
+sepolicy: Add prop to make TrickyStore and PIF optional [2/5]
+Fix audio interrupts and session state corrupts when codec configuration bypass during streaming
+custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]
