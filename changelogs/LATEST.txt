@@ -1,10 +1,4 @@
-Notable ROM changes 12/16:
+Notable ROM changes 12/17:
 ==============================
-vars: Update qcom tags
-New translations (#168)
-sdk: Kill Trust onboarding notification symbols
-LineageParts: Warn before disabling lock screen
-Evolver: Add prop to make TrickyStore and PIF optional [4/5]
-sepolicy: Add prop to make TrickyStore and PIF optional [2/5]
-Fix audio interrupts and session state corrupts when codec configuration bypass during streaming
-custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]
+minui: Prefer a fixed-rate mode over a VRR timing
+manifest: Track our fork of sm8850 sepolicy_vndr

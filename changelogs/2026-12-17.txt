@@ -1,0 +1,4 @@
+Notable ROM changes 12/17:
+==============================
+minui: Prefer a fixed-rate mode over a VRR timing
+manifest: Track our fork of sm8850 sepolicy_vndr

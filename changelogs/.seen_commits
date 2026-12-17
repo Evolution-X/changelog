@@ -2142,3 +2142,5 @@ packages_apps_Evolver::Evolver: Add prop to make TrickyStore and PIF optional [4
 device_evolution_sepolicy::sepolicy: Add prop to make TrickyStore and PIF optional [2/5]
 packages_modules_Bluetooth::Fix audio interrupts and session state corrupts when codec configuration bypass during streaming
 bionic::custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]
+bootable_recovery::minui: Prefer a fixed-rate mode over a VRR timing
+manifest::manifest: Track our fork of sm8850 sepolicy_vndr
