@@ -1,0 +1,6 @@
+Notable ROM changes 12/18:
+==============================
+Codec2: Back off failed buffer producer transactions
+Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
+Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
+custom_rom_hide: Serve the full build identity to DroidGuard
