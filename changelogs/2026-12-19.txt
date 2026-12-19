@@ -1,0 +1,16 @@
+Notable ROM changes 12/19:
+==============================
+Telecomm: Keep pending Bluetooth audio routes until SCO connects
+GameSpace: Use the platform material3
+GameSpace: Drop IconTinterUtils
+GameSpace: Drop unused setting strings
+GameSpace: Update README with the current feature set
+GameSpace: Disable status bar double tap to sleep in-game
+GameSpace: Add a countdown before auto-handling in-game calls
+GameSpace: Drive panel tiles without AxPlatformService
+Settings: Rebrand GameSpace package to com.crdroid.gamespace
+common: Rebrand GameSpace package to com.crdroid.gamespace
+sepolicy: Allow GameSpace to use the PowerShare HAL
+extras: sdk: Drop platform hooks
+AudioMixer: Skip the AOSP downmixer for non-stereo output
+audio: Expose the AOSP downmix implementation UUID

@@ -2148,3 +2148,17 @@ frameworks_av::Codec2: Back off failed buffer producer transactions
 packages_apps_Evolver::Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
 packages_apps_Evolver::Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
 bionic::custom_rom_hide: Serve the full build identity to DroidGuard
+packages_services_Telecomm::Telecomm: Keep pending Bluetooth audio routes until SCO connects
+packages_apps_GameSpace::GameSpace: Use the platform material3
+packages_apps_GameSpace::GameSpace: Drop IconTinterUtils
+packages_apps_GameSpace::GameSpace: Drop unused setting strings
+packages_apps_GameSpace::GameSpace: Update README with the current feature set
+packages_apps_GameSpace::GameSpace: Disable status bar double tap to sleep in-game
+packages_apps_GameSpace::GameSpace: Add a countdown before auto-handling in-game calls
+packages_apps_GameSpace::GameSpace: Drive panel tiles without AxPlatformService
+packages_apps_Settings::Settings: Rebrand GameSpace package to com.crdroid.gamespace
+vendor_evolution::common: Rebrand GameSpace package to com.crdroid.gamespace
+device_evolution_sepolicy::sepolicy: Allow GameSpace to use the PowerShare HAL
+vendor_extras::extras: sdk: Drop platform hooks
+frameworks_av::AudioMixer: Skip the AOSP downmixer for non-stereo output
+system_media::audio: Expose the AOSP downmix implementation UUID

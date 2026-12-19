@@ -1,6 +1,16 @@
-Notable ROM changes 12/18:
+Notable ROM changes 12/19:
 ==============================
-Codec2: Back off failed buffer producer transactions
-Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
-Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
-custom_rom_hide: Serve the full build identity to DroidGuard
+Telecomm: Keep pending Bluetooth audio routes until SCO connects
+GameSpace: Use the platform material3
+GameSpace: Drop IconTinterUtils
+GameSpace: Drop unused setting strings
+GameSpace: Update README with the current feature set
+GameSpace: Disable status bar double tap to sleep in-game
+GameSpace: Add a countdown before auto-handling in-game calls
+GameSpace: Drive panel tiles without AxPlatformService
+Settings: Rebrand GameSpace package to com.crdroid.gamespace
+common: Rebrand GameSpace package to com.crdroid.gamespace
+sepolicy: Allow GameSpace to use the PowerShare HAL
+extras: sdk: Drop platform hooks
+AudioMixer: Skip the AOSP downmixer for non-stereo output
+audio: Expose the AOSP downmix implementation UUID
