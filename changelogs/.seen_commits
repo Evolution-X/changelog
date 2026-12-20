@@ -2162,3 +2162,8 @@ device_evolution_sepolicy::sepolicy: Allow GameSpace to use the PowerShare HAL
 vendor_extras::extras: sdk: Drop platform hooks
 frameworks_av::AudioMixer: Skip the AOSP downmixer for non-stereo output
 system_media::audio: Expose the AOSP downmix implementation UUID
+frameworks_av::AudioPolicy: Filter music postprocessing by game usage
+frameworks_av::AudioPolicy: Honor explicit patch and rerouting effect chains
+hardware_interfaces::audio: Describe optional game usage filters in effects XML
+hardware_interfaces::audio: Allow patch and rerouting in the effects XML schema
+vendor_extras::Revert "extras: sdk: material3: Update Material 3 library to v1.5.0-alpha23"

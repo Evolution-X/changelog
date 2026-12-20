@@ -1,0 +1,7 @@
+Notable ROM changes 12/20:
+==============================
+AudioPolicy: Filter music postprocessing by game usage
+AudioPolicy: Honor explicit patch and rerouting effect chains
+audio: Describe optional game usage filters in effects XML
+audio: Allow patch and rerouting in the effects XML schema
+Revert "extras: sdk: material3: Update Material 3 library to v1.5.0-alpha23"
