@@ -1,7 +1,45 @@
-Notable ROM changes 12/20:
+Notable ROM changes 12/21:
 ==============================
-AudioPolicy: Filter music postprocessing by game usage
-AudioPolicy: Honor explicit patch and rerouting effect chains
-audio: Describe optional game usage filters in effects XML
-audio: Allow patch and rerouting in the effects XML schema
-Revert "extras: sdk: material3: Update Material 3 library to v1.5.0-alpha23"
+SBC-XQ: a2dp: Negotiate high bitrate SBC Dual Channel [3/4]
+SBC-XQ: a2dp: Negotiate 48 kHz from encoder capabilities [2/4]
+SBC-XQ: a2dp: Respect the negotiated MTU when limiting SBC offload [1/4]
+a2dp: Skip audio context reconfig for SW codecs
+SBC-XQ: bluetooth: Configure SBC offload encoder capabilities [4/4]
+SensorService: Skip death registration for local listeners
+GameSpace: Set the content color of the game panel
+GameSpace: Don't read the PSS of every cached app before killing them
+audiopolicy: Let hi-res tracks with the deep buffer flag go direct
+Camera: Removing cachedump call to miminimize delay during close.
+libmedia: Don't charset-detect tags that are already UTF-8
+MediaHTTP: resolve mName race condition issue
+EffectDownmix: Report the current configuration on EFFECT_CMD_DUMP
+AudioFlinger: Keep output stage effects on the closing spatializer
+vold: Fix the owners of files left over from sdcardfs
+sepolicy: Allow vold to read packages.list
+Settings: Add back gesture arrow style shortcut
+ParanoidSense: Prevent exception in CloseCameraCallable when camera is already closed
+ParanoidSense: Fix NullPointerException in FaceAuthenticationController
+MultiSimSettingController: Don't disable data before a default data sub exists
+telephony: ims: Fix stale command replay and missing log string in ImsEnablementTracker
+Ignore null action in ImsResolver.
+release: Enable bigger_shader_cache flag
+config: Update ThemeStore package
+Evolver: Remove AxThemeStore shortcut
+Evolver: Add plug-in animation theme shortcut to charging
+Evolver: Add battery icon theme shortcut to status bar
+Evolver: Add system icon pack shortcut to themes
+Evolver: Add Wi-Fi icons shortcut to status bar
+Evolver: Add signal icons shortcut to status bar
+ThemeStore: Name Evolution X in the picker footers
+ThemeStore: Let charging overlays replace the drawn animation
+ThemeStore: Leave out the pickers Evolver has
+ThemeStore: Use the Evolution X theme repository
+ThemeStore: Add UDFPS icons and animations pickers
+bootanimation: Add Neon Evolution X style
+themes: Add Ember charging animation
+themes: Move back gestures to their own catalog
+themes: Move charging animations to their own catalog
+themes: Move battery styles to their own catalog
+themes: Move icon packs to their own catalog
+themes: Move Wi-Fi icons to their own catalog
+themes: Move signal icons to their own catalog

@@ -2167,3 +2167,46 @@ frameworks_av::AudioPolicy: Honor explicit patch and rerouting effect chains
 hardware_interfaces::audio: Describe optional game usage filters in effects XML
 hardware_interfaces::audio: Allow patch and rerouting in the effects XML schema
 vendor_extras::Revert "extras: sdk: material3: Update Material 3 library to v1.5.0-alpha23"
+packages_modules_Bluetooth::SBC-XQ: a2dp: Negotiate high bitrate SBC Dual Channel [3/4]
+packages_modules_Bluetooth::SBC-XQ: a2dp: Negotiate 48 kHz from encoder capabilities [2/4]
+packages_modules_Bluetooth::SBC-XQ: a2dp: Respect the negotiated MTU when limiting SBC offload [1/4]
+packages_modules_Bluetooth::a2dp: Skip audio context reconfig for SW codecs
+hardware_interfaces::SBC-XQ: bluetooth: Configure SBC offload encoder capabilities [4/4]
+frameworks_native::SensorService: Skip death registration for local listeners
+packages_apps_GameSpace::GameSpace: Set the content color of the game panel
+packages_apps_GameSpace::GameSpace: Don't read the PSS of every cached app before killing them
+frameworks_av::audiopolicy: Let hi-res tracks with the deep buffer flag go direct
+frameworks_av::Camera: Removing cachedump call to miminimize delay during close.
+frameworks_av::libmedia: Don't charset-detect tags that are already UTF-8
+frameworks_av::MediaHTTP: resolve mName race condition issue
+frameworks_av::EffectDownmix: Report the current configuration on EFFECT_CMD_DUMP
+frameworks_av::AudioFlinger: Keep output stage effects on the closing spatializer
+system_vold::vold: Fix the owners of files left over from sdcardfs
+system_sepolicy::sepolicy: Allow vold to read packages.list
+packages_apps_Settings::Settings: Add back gesture arrow style shortcut
+packages_apps_FaceUnlock::ParanoidSense: Prevent exception in CloseCameraCallable when camera is already closed
+packages_apps_FaceUnlock::ParanoidSense: Fix NullPointerException in FaceAuthenticationController
+frameworks_opt_telephony::MultiSimSettingController: Don't disable data before a default data sub exists
+frameworks_opt_telephony::telephony: ims: Fix stale command replay and missing log string in ImsEnablementTracker
+frameworks_opt_telephony::Ignore null action in ImsResolver.
+vendor_evolution::release: Enable bigger_shader_cache flag
+vendor_evolution::config: Update ThemeStore package
+packages_apps_Evolver::Evolver: Remove AxThemeStore shortcut
+packages_apps_Evolver::Evolver: Add plug-in animation theme shortcut to charging
+packages_apps_Evolver::Evolver: Add battery icon theme shortcut to status bar
+packages_apps_Evolver::Evolver: Add system icon pack shortcut to themes
+packages_apps_Evolver::Evolver: Add Wi-Fi icons shortcut to status bar
+packages_apps_Evolver::Evolver: Add signal icons shortcut to status bar
+packages_apps_ThemeStore::ThemeStore: Name Evolution X in the picker footers
+packages_apps_ThemeStore::ThemeStore: Let charging overlays replace the drawn animation
+packages_apps_ThemeStore::ThemeStore: Leave out the pickers Evolver has
+packages_apps_ThemeStore::ThemeStore: Use the Evolution X theme repository
+packages_apps_ThemeStore::ThemeStore: Add UDFPS icons and animations pickers
+vendor_themes::bootanimation: Add Neon Evolution X style
+vendor_themes::themes: Add Ember charging animation
+vendor_themes::themes: Move back gestures to their own catalog
+vendor_themes::themes: Move charging animations to their own catalog
+vendor_themes::themes: Move battery styles to their own catalog
+vendor_themes::themes: Move icon packs to their own catalog
+vendor_themes::themes: Move Wi-Fi icons to their own catalog
+vendor_themes::themes: Move signal icons to their own catalog
