@@ -1,0 +1,128 @@
+Notable ROM changes 12/22:
+==============================
+SF: PowerAdvisor: Don't lock mDisplayTimingData in setDisplays()
+libbinder: fix race between binder entering and freeing
+Fix SurfaceFlinger crash when getVsyncSchedule returns null
+Fix PowerAdvisor fd leak
+Prevent integer overflow in layer weight calculation
+libbinder: fix Parcel FD leaks caused by unrecognized object types.
+MultifileBlobCache: Fix DIR leak in opendir/closedir
+Fix potential null pointer dereference in BackendUnifiedServiceManager
+Fix FD leak during offloaded GPU composition for virtual displays
+Exit adbd gracefully instead of crashing when framework crashes.
+Prevent file descriptor leakage to child processes
+binder_ndk: Fix leak in getPersistableBundle
+SurfaceFlinger: Detach VirtualDisplayThread to prevent crash
+SF: Fix null pointer dereference in HWComposer::executeCommands
+gd: hci: Use Handler::Synchronize() in the HciLayer destructor
+AL: Fix deadlock during user switch
+btm_iso: Fix crash during BT off/on
+Fix crash in scanCleanupNative
+Fix data races in BluetoothAudioClientInterface during HAL restarts
+Fix hang in LE connection initiation
+Fix ConcurrentModificationException in MediaPlayerList
+Fix race condition in BluetoothGatt state callbacks
+BMS: Fix IllegalArgumentException during fast user switch
+LeAudioPeripheral: Fix ConcurrentModificationException in AudioProxy
+Fix memory leak in HandleMap
+prevent JNI deadlock at shutdown
+LeAudio: Fix crash in HalStreamManager on channel removal
+CSIP: Fix NPE when removing or connecting unmapped CSIS devices
+Fix potential crash in CoverArt
+Fix socket FD desynchronization race condition
+gd: Fix batch scan disable crash
+Fix NPE MediaBrowserWrapper
+Crash on AdvertiseManager Dump During BLE Off
+Fix crash on BT OFF during LE Audio pairing
+Prevent memory leak during BLE SDU reassembly
+Fix potential crash
+PAN: Add NULL check for data_queue to prevent native crash
+Fix crash on empty HAS presets
+Fix shutdown race in HciLayer
+Fix unitialize value crash
+Fix possible OOB read in gap_ble.cc
+Bluetooth: Fix integer overflow in GATT handle allocation
+Fix use-after-free on Opus encoder initialization failure
+Bluetooth: Fix Use-After-Free in SniffOffload parameter updates
+Fix UAF in GATT server offload timeout
+Fix heap OOB write in preset serialization
+Fix heap buffer overflow in btif_hf on BTA_AG_CLOSE_EVT
+Fix Bluetooth pairing bypass via CoD mismatch
+WifiEnterpriseConfig: Hide sanitizeCredentials() from the API
+wifi: Fix redundant driver country code changed events
+Fix potential NullPointerException in WifiDataStall logging.
+wifi: Fix race in LocalOnlyHotspot registration
+Fix system_server crashes in Wi-Fi Aware and RTT callbacks
+Fix deadlock during Wi-Fi P2P client disconnect
+Fix WIFI_UID Keystore deletion vulnerability via suggestion and config flows
+wifi: Fix LOHS custom config bssid permission bypass
+Fix memory and buffer count leak in Camera3StreamSplitter on client death
+audioserver: fix initial priority to help avoid ANR
+libaudiohal@aidl: Fix closing vs. sending command race
+VirtualDeviceCameraIdMapper: Fix TOCTOU race in removeCamera
+Fix UBSan sub-overflow abort in MediaCodec metrics
+Fix CryptoAsyncThreadLeak in MediaCodec
+Fix visualizer latency compensation overflow
+MPEG4Extractor: Fix NULL deref and track leak in getTrackMetaData
+Fix heap OOB write in MediaImageDecoder
+Fix cross-tag count OOB read in FrameProcessor
+HEIF extractor: handle zero extents gracefully
+MPEG4Extractor: Prevent integer overflow in parseSegmentIndex
+Avoid multiply overflow in ogg extractor
+MPEG4Extractor: Fix int64 overflow in saio handler
+Fix potential integer overflows in MPEG4Source parse logic
+Fix potential integer overflow in hasNoSps checks
+Fix potential integer overflow in WAV duration calculation
+Fix Display Settings icons corruption on resolution change
+Fix memory leak in SatelliteRepository and thread leak in isSatelliteOn.
+Fix crashed, if there is no PackageManager instance.
+Fix CredMan settings crash when configuration changed
+Cleanup surfaces on detach to prevent memory leak and lingering surface
+Guard SettingsLaunchpadActivity against unexpected crashes
+Fix IllegalStateException in AppBatteryPreferenceController
+Fix media volume icon getting stuck when unmuted
+Fix NPE in KeyboardSettingsPreferenceController
+Fix NPE problem if fragment name is null.
+Fix null pointer crash in ActionDisabledByAdminDialogHelper
+Fix NullPointerException in SystemUpdateManagerExt
+Fix NPE in CreateUserDialogController during user creation flow
+Fix intent redirection vulnerability in Settings deep links
+Prevent possible thumbnail exception
+Fix NPE in WallpaperPreviewActivity fullscreen request
+Fix crash in AppbarFragment
+Fix ANR caused by blocking Binder call in applyWallpaper
+Fix premature inode eviction & FD leaks
+Prevent FUSE renames from overwriting unchanged MIME types
+Fix CursorIndexOutOfBoundsException in LocationMetadataUtils
+Fix NullPointerException in SearchMediaExecutor
+Fix location metadata redaction bypass for original media format files
+Prevent projection allowlist from leaking into selection validation
+Fix path traversal vulnerability in Trashed files
+Fix crashes in MmsProvider insert and update
+Fix security vulnerability in SmsProvider delete by ID
+Fix system_server crash caused by empty PhoneAccount address
+Fix NPE in CallerInfo and add fault tolerance in CallerInfoAsyncQuery
+Fix stuck SPEAKER_OFF state in CallAudioRouteController
+Remove some synchronized blocks to avoid deadlock
+Clean up leaked Call objects upon Transactional API failure
+Fix NPE in CallLogManager caused by null DisconnectCause
+Handle null pointer, broaden exception catch, and resolve resource leak in PhoneUtils#playSound.
+Fix NPE at TelephonyConnectionService
+Fix NullPointerException in PhoneGlobals on non-telephony devices
+Fix security vulnerability in ITelephony.overrideCarrierRoamingNtnEligibilityChanged()
+Fix data service allowlist bypass via package spoofing
+Fix carrier-app allowlist bypass via caller-supplied package-name spoofing
+Fix crash loop in CarrierKeyDownloadManager due to uncaught Error
+Fix NullPointerException in DataConfigManager
+Fix 5G icon dormancy leak during EPS Fallback
+Fix binder thread leak in AdnRecordCache
+Fix deadlock in UiccCardApplication.getPin1State()
+Validate and gracefully handle null PendingIntent in AppSmsManager
+Fix NullPointerException in SatelliteController
+Telephony: Fix auto-unboxing NullPointerException in cache maps
+Telephony: Fix NPE in Phone.isEmergencyCallOnly
+Catch IllegalStateException in ImsPhoneCallTracker to prevent crash during hot swap.
+Fix NPE in ImsResolver when checking ImsService permissions
+Fix SecurityException in getSubscriptionUserHandle via SmsPermissions
+Fix DataServiceManager permission leakage vulnerability
+pixel-style: Suffix the GMS overlay packages and raise their priority

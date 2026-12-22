@@ -2210,3 +2210,129 @@ vendor_themes::themes: Move battery styles to their own catalog
 vendor_themes::themes: Move icon packs to their own catalog
 vendor_themes::themes: Move Wi-Fi icons to their own catalog
 vendor_themes::themes: Move signal icons to their own catalog
+frameworks_native::SF: PowerAdvisor: Don't lock mDisplayTimingData in setDisplays()
+frameworks_native::libbinder: fix race between binder entering and freeing
+frameworks_native::Fix SurfaceFlinger crash when getVsyncSchedule returns null
+frameworks_native::Fix PowerAdvisor fd leak
+frameworks_native::Prevent integer overflow in layer weight calculation
+frameworks_native::libbinder: fix Parcel FD leaks caused by unrecognized object types.
+frameworks_native::MultifileBlobCache: Fix DIR leak in opendir/closedir
+frameworks_native::Fix potential null pointer dereference in BackendUnifiedServiceManager
+frameworks_native::Fix FD leak during offloaded GPU composition for virtual displays
+frameworks_native::Exit adbd gracefully instead of crashing when framework crashes.
+frameworks_native::Prevent file descriptor leakage to child processes
+frameworks_native::binder_ndk: Fix leak in getPersistableBundle
+frameworks_native::SurfaceFlinger: Detach VirtualDisplayThread to prevent crash
+frameworks_native::SF: Fix null pointer dereference in HWComposer::executeCommands
+packages_modules_Bluetooth::gd: hci: Use Handler::Synchronize() in the HciLayer destructor
+packages_modules_Bluetooth::AL: Fix deadlock during user switch
+packages_modules_Bluetooth::btm_iso: Fix crash during BT off/on
+packages_modules_Bluetooth::Fix crash in scanCleanupNative
+packages_modules_Bluetooth::Fix data races in BluetoothAudioClientInterface during HAL restarts
+packages_modules_Bluetooth::Fix hang in LE connection initiation
+packages_modules_Bluetooth::Fix ConcurrentModificationException in MediaPlayerList
+packages_modules_Bluetooth::Fix race condition in BluetoothGatt state callbacks
+packages_modules_Bluetooth::BMS: Fix IllegalArgumentException during fast user switch
+packages_modules_Bluetooth::LeAudioPeripheral: Fix ConcurrentModificationException in AudioProxy
+packages_modules_Bluetooth::Fix memory leak in HandleMap
+packages_modules_Bluetooth::prevent JNI deadlock at shutdown
+packages_modules_Bluetooth::LeAudio: Fix crash in HalStreamManager on channel removal
+packages_modules_Bluetooth::CSIP: Fix NPE when removing or connecting unmapped CSIS devices
+packages_modules_Bluetooth::Fix potential crash in CoverArt
+packages_modules_Bluetooth::Fix socket FD desynchronization race condition
+packages_modules_Bluetooth::gd: Fix batch scan disable crash
+packages_modules_Bluetooth::Fix NPE MediaBrowserWrapper
+packages_modules_Bluetooth::Crash on AdvertiseManager Dump During BLE Off
+packages_modules_Bluetooth::Fix crash on BT OFF during LE Audio pairing
+packages_modules_Bluetooth::Prevent memory leak during BLE SDU reassembly
+packages_modules_Bluetooth::Fix potential crash
+packages_modules_Bluetooth::PAN: Add NULL check for data_queue to prevent native crash
+packages_modules_Bluetooth::Fix crash on empty HAS presets
+packages_modules_Bluetooth::Fix shutdown race in HciLayer
+packages_modules_Bluetooth::Fix unitialize value crash
+packages_modules_Bluetooth::Fix possible OOB read in gap_ble.cc
+packages_modules_Bluetooth::Bluetooth: Fix integer overflow in GATT handle allocation
+packages_modules_Bluetooth::Fix use-after-free on Opus encoder initialization failure
+packages_modules_Bluetooth::Bluetooth: Fix Use-After-Free in SniffOffload parameter updates
+packages_modules_Bluetooth::Fix UAF in GATT server offload timeout
+packages_modules_Bluetooth::Fix heap OOB write in preset serialization
+packages_modules_Bluetooth::Fix heap buffer overflow in btif_hf on BTA_AG_CLOSE_EVT
+packages_modules_Bluetooth::Fix Bluetooth pairing bypass via CoD mismatch
+packages_modules_Wifi::WifiEnterpriseConfig: Hide sanitizeCredentials() from the API
+packages_modules_Wifi::wifi: Fix redundant driver country code changed events
+packages_modules_Wifi::Fix potential NullPointerException in WifiDataStall logging.
+packages_modules_Wifi::wifi: Fix race in LocalOnlyHotspot registration
+packages_modules_Wifi::Fix system_server crashes in Wi-Fi Aware and RTT callbacks
+packages_modules_Wifi::Fix deadlock during Wi-Fi P2P client disconnect
+packages_modules_Wifi::Fix WIFI_UID Keystore deletion vulnerability via suggestion and config flows
+packages_modules_Wifi::wifi: Fix LOHS custom config bssid permission bypass
+frameworks_av::Fix memory and buffer count leak in Camera3StreamSplitter on client death
+frameworks_av::audioserver: fix initial priority to help avoid ANR
+frameworks_av::libaudiohal@aidl: Fix closing vs. sending command race
+frameworks_av::VirtualDeviceCameraIdMapper: Fix TOCTOU race in removeCamera
+frameworks_av::Fix UBSan sub-overflow abort in MediaCodec metrics
+frameworks_av::Fix CryptoAsyncThreadLeak in MediaCodec
+frameworks_av::Fix visualizer latency compensation overflow
+frameworks_av::MPEG4Extractor: Fix NULL deref and track leak in getTrackMetaData
+frameworks_av::Fix heap OOB write in MediaImageDecoder
+frameworks_av::Fix cross-tag count OOB read in FrameProcessor
+frameworks_av::HEIF extractor: handle zero extents gracefully
+frameworks_av::MPEG4Extractor: Prevent integer overflow in parseSegmentIndex
+frameworks_av::Avoid multiply overflow in ogg extractor
+frameworks_av::MPEG4Extractor: Fix int64 overflow in saio handler
+frameworks_av::Fix potential integer overflows in MPEG4Source parse logic
+frameworks_av::Fix potential integer overflow in hasNoSps checks
+frameworks_av::Fix potential integer overflow in WAV duration calculation
+packages_apps_Settings::Fix Display Settings icons corruption on resolution change
+packages_apps_Settings::Fix memory leak in SatelliteRepository and thread leak in isSatelliteOn.
+packages_apps_Settings::Fix crashed, if there is no PackageManager instance.
+packages_apps_Settings::Fix CredMan settings crash when configuration changed
+packages_apps_Settings::Cleanup surfaces on detach to prevent memory leak and lingering surface
+packages_apps_Settings::Guard SettingsLaunchpadActivity against unexpected crashes
+packages_apps_Settings::Fix IllegalStateException in AppBatteryPreferenceController
+packages_apps_Settings::Fix media volume icon getting stuck when unmuted
+packages_apps_Settings::Fix NPE in KeyboardSettingsPreferenceController
+packages_apps_Settings::Fix NPE problem if fragment name is null.
+packages_apps_Settings::Fix null pointer crash in ActionDisabledByAdminDialogHelper
+packages_apps_Settings::Fix NullPointerException in SystemUpdateManagerExt
+packages_apps_Settings::Fix NPE in CreateUserDialogController during user creation flow
+packages_apps_Settings::Fix intent redirection vulnerability in Settings deep links
+packages_apps_WallpaperPicker2::Prevent possible thumbnail exception
+packages_apps_WallpaperPicker2::Fix NPE in WallpaperPreviewActivity fullscreen request
+packages_apps_WallpaperPicker2::Fix crash in AppbarFragment
+packages_apps_WallpaperPicker2::Fix ANR caused by blocking Binder call in applyWallpaper
+packages_providers_MediaProvider::Fix premature inode eviction & FD leaks
+packages_providers_MediaProvider::Prevent FUSE renames from overwriting unchanged MIME types
+packages_providers_MediaProvider::Fix CursorIndexOutOfBoundsException in LocationMetadataUtils
+packages_providers_MediaProvider::Fix NullPointerException in SearchMediaExecutor
+packages_providers_MediaProvider::Fix location metadata redaction bypass for original media format files
+packages_providers_MediaProvider::Prevent projection allowlist from leaking into selection validation
+packages_providers_MediaProvider::Fix path traversal vulnerability in Trashed files
+packages_providers_TelephonyProvider::Fix crashes in MmsProvider insert and update
+packages_providers_TelephonyProvider::Fix security vulnerability in SmsProvider delete by ID
+packages_services_Telecomm::Fix system_server crash caused by empty PhoneAccount address
+packages_services_Telecomm::Fix NPE in CallerInfo and add fault tolerance in CallerInfoAsyncQuery
+packages_services_Telecomm::Fix stuck SPEAKER_OFF state in CallAudioRouteController
+packages_services_Telecomm::Remove some synchronized blocks to avoid deadlock
+packages_services_Telecomm::Clean up leaked Call objects upon Transactional API failure
+packages_services_Telecomm::Fix NPE in CallLogManager caused by null DisconnectCause
+packages_services_Telephony::Handle null pointer, broaden exception catch, and resolve resource leak in PhoneUtils#playSound.
+packages_services_Telephony::Fix NPE at TelephonyConnectionService
+packages_services_Telephony::Fix NullPointerException in PhoneGlobals on non-telephony devices
+packages_services_Telephony::Fix security vulnerability in ITelephony.overrideCarrierRoamingNtnEligibilityChanged()
+packages_services_Telephony::Fix data service allowlist bypass via package spoofing
+packages_services_Telephony::Fix carrier-app allowlist bypass via caller-supplied package-name spoofing
+frameworks_opt_telephony::Fix crash loop in CarrierKeyDownloadManager due to uncaught Error
+frameworks_opt_telephony::Fix NullPointerException in DataConfigManager
+frameworks_opt_telephony::Fix 5G icon dormancy leak during EPS Fallback
+frameworks_opt_telephony::Fix binder thread leak in AdnRecordCache
+frameworks_opt_telephony::Fix deadlock in UiccCardApplication.getPin1State()
+frameworks_opt_telephony::Validate and gracefully handle null PendingIntent in AppSmsManager
+frameworks_opt_telephony::Fix NullPointerException in SatelliteController
+frameworks_opt_telephony::Telephony: Fix auto-unboxing NullPointerException in cache maps
+frameworks_opt_telephony::Telephony: Fix NPE in Phone.isEmergencyCallOnly
+frameworks_opt_telephony::Catch IllegalStateException in ImsPhoneCallTracker to prevent crash during hot swap.
+frameworks_opt_telephony::Fix NPE in ImsResolver when checking ImsService permissions
+frameworks_opt_telephony::Fix SecurityException in getSubscriptionUserHandle via SmsPermissions
+frameworks_opt_telephony::Fix DataServiceManager permission leakage vulnerability
+vendor_pixel-style::pixel-style: Suffix the GMS overlay packages and raise their priority
