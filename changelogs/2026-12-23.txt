@@ -1,0 +1,3 @@
+Notable ROM changes 12/23:
+==============================
+Settings: Default Smart 5G toggle on when config_supportSmart5G is true

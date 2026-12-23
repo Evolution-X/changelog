@@ -2336,3 +2336,4 @@ frameworks_opt_telephony::Fix NPE in ImsResolver when checking ImsService permis
 frameworks_opt_telephony::Fix SecurityException in getSubscriptionUserHandle via SmsPermissions
 frameworks_opt_telephony::Fix DataServiceManager permission leakage vulnerability
 vendor_pixel-style::pixel-style: Suffix the GMS overlay packages and raise their priority
+packages_apps_Settings::Settings: Default Smart 5G toggle on when config_supportSmart5G is true
