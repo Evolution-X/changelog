@@ -1,3 +1,6 @@
-Notable ROM changes 12/23:
+Notable ROM changes 12/24:
 ==============================
-Settings: Default Smart 5G toggle on when config_supportSmart5G is true
+Evolver: About: Add donors
+audio: Bound HIDL effect replies to the allocated buffer
+camera: Ignore SIGPIPE in the 2.4 provider
+custom_rom_hide: Make property serial checks cheap

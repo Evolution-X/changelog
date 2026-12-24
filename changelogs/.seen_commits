@@ -2337,3 +2337,7 @@ frameworks_opt_telephony::Fix SecurityException in getSubscriptionUserHandle via
 frameworks_opt_telephony::Fix DataServiceManager permission leakage vulnerability
 vendor_pixel-style::pixel-style: Suffix the GMS overlay packages and raise their priority
 packages_apps_Settings::Settings: Default Smart 5G toggle on when config_supportSmart5G is true
+packages_apps_Evolver::Evolver: About: Add donors
+hardware_interfaces::audio: Bound HIDL effect replies to the allocated buffer
+hardware_interfaces::camera: Ignore SIGPIPE in the 2.4 provider
+bionic::custom_rom_hide: Make property serial checks cheap
