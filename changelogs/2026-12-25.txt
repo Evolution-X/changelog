@@ -1,0 +1,4 @@
+Notable ROM changes 12/25:
+==============================
+Evolver: EmojiController: Show each online style in its own look
+emoji: Add preview fonts to the catalog
