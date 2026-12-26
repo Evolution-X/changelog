@@ -1,0 +1,13 @@
+Notable ROM changes 12/26:
+==============================
+Settings: Resolve font config strings in code
+GameSpace: Don't crash when the danmaku listener is gone on connect
+health: Run charging control callbacks on its own thread
+config: Ship the Plasma Mobile sounds on mobile only
+Launcher3: Fix crashes when switching folders too fast
+Launcher3: Fix NPE when screen reader is active
+btif_av: Don't restart the session for a game context the codec ignores
+LineageParts: Clamp the charging limit slider
+libc: Let crash_dump read the real maps
+bionic: Don't hide files inside the native app zygote
+themes: Add Acherus, Hollow, Liv and Pavlova signal and Wi-Fi icons

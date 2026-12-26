@@ -2343,3 +2343,14 @@ hardware_interfaces::camera: Ignore SIGPIPE in the 2.4 provider
 bionic::custom_rom_hide: Make property serial checks cheap
 packages_apps_Evolver::Evolver: EmojiController: Show each online style in its own look
 vendor_themes::emoji: Add preview fonts to the catalog
+packages_apps_Settings::Settings: Resolve font config strings in code
+packages_apps_GameSpace::GameSpace: Don't crash when the danmaku listener is gone on connect
+lineage-sdk::health: Run charging control callbacks on its own thread
+vendor_evolution::config: Ship the Plasma Mobile sounds on mobile only
+packages_apps_Launcher3::Launcher3: Fix crashes when switching folders too fast
+packages_apps_Launcher3::Launcher3: Fix NPE when screen reader is active
+packages_modules_Bluetooth::btif_av: Don't restart the session for a game context the codec ignores
+packages_apps_LineageParts::LineageParts: Clamp the charging limit slider
+bionic::libc: Let crash_dump read the real maps
+bionic::bionic: Don't hide files inside the native app zygote
+vendor_themes::themes: Add Acherus, Hollow, Liv and Pavlova signal and Wi-Fi icons
