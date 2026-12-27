@@ -1,5 +1,0 @@
-Notable ROM changes 10/10:
-==============================
-Evolver: Drop Google Monet [2/2]
-RippleView: stop leaking animator listeners across ripples
-bootanimation: Update from Pixel 11 series

@@ -1,5 +1,0 @@
-Notable ROM changes 05/27:
-==============================
-Evolver: TrickyStore: add per-package default modes on reset
-Evolver: Power menu: Add granular restart action toggles
-sdk: LineageSettings: Add POWER_MENU_RESTART_ACTIONS system setting

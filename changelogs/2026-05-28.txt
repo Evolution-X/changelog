@@ -1,3 +1,0 @@
-Notable ROM changes 05/28:
-==============================
-Evolver: TrickyStore: improve target management and GMS reset handling

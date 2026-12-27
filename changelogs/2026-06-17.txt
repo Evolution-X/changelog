@@ -1,6 +1,0 @@
-Notable ROM changes 06/17:
-==============================
-Health: poll battery on the awake interval despite epoll events
-MediaProvider: Gate verbose picker DB failure logging behind isLoggable
-thermal: increase Thermal HAL uevent buffer
-Allow init and vendor_init to access proc_type

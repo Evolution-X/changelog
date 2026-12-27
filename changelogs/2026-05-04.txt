@@ -1,9 +1,0 @@
-Notable ROM changes 05/04:
-==============================
-Evolver: Allow configure bass haptics playback for pulse
-Evolver: Add subtle haptics on bass spikes
-Evolver: Add particle and waveform renderer styles
-sepolicy: Address sandbox denials
-sepolicy: Add permissions for secure Sandbox Vault
-Automatic translation import
-Automatic translation import

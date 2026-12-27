@@ -1,6 +1,0 @@
-Notable ROM changes 09/15:
-==============================
-overlay: Apply shared library resources at build time
-overlays: Stop including the unsupported SystemUI VPN overlay
-overlays: Target the shipped modular system packages
-GoogleConfigOverlay: Use the platform DeviceLock controller

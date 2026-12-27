@@ -1,7 +1,0 @@
-Notable ROM changes 09/28:
-==============================
-extras: sdk: Add PrimarySwitchPreference
-extras: sdk: Add EditableSliderPreference
-gms: Build more packages with gms_pico
-config: Switch to SettingsGoogle/SystemUIGoogle for GMS builds
-Settings: Allow configuring haptics for wake gestures [2/2]

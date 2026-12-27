@@ -1,5 +1,0 @@
-Notable ROM changes 07/15:
-==============================
-Evolver: trickystore: sync default target modes with TEESimulator
-Evolver: trickystore: expand patch date dialog to multi-line format
-Evolver: pif: preserve per-package patch config on canary fetch

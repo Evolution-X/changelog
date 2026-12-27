@@ -1,7 +1,0 @@
-Notable ROM changes 09/14:
-==============================
-gms: Revert Pixel Launcher to mustang CP2A
-check_boot_jars: Add camera packages to the whitelist
-check_boot_jars: Add xiaomi packages to the whitelist
-vold: Fallback to direct restorecon if property set fails
-bluetooth/aidl/default: Fix CPU spin while waiting for HCI

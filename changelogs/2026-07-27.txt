@@ -1,3 +1,0 @@
-Notable ROM changes 07/27:
-==============================
-Evolver: Update members

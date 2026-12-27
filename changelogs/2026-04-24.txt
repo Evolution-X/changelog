@@ -1,6 +1,0 @@
-Notable ROM changes 04/24:
-==============================
-Evolver: Drop redundant Photos spoof code in PIF
-Evolver: TrickyStore: Add security patch date management
-Evolver: Add Google Wallet to TrickyStore auto-select list
-version: Uprev to 11.6.4

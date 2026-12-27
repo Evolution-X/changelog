@@ -1,4 +1,0 @@
-Notable ROM changes 06/12:
-==============================
-Evolver: Extend volume slider modes
-Revert "release: disable new dozing keyguard states"

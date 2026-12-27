@@ -1,3 +1,0 @@
-Notable ROM changes 06/02:
-==============================
-config: CUSTOM_LOCALES: Add Central Kurdish

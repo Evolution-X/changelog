@@ -1,3 +1,0 @@
-Notable ROM changes 07/14:
-==============================
-New translations evolution_strings.xml (Turkish)

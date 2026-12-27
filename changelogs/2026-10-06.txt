@@ -1,5 +1,0 @@
-Notable ROM changes 10/06:
-==============================
-config: Drop ThemeIcons
-gms: Update from grizzly_beta DP11.260918.005
-Remove unused ext_attrs from playerapplicationsetting_cb

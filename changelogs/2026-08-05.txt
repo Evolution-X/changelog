@@ -1,4 +1,0 @@
-Notable ROM changes 08/05:
-==============================
-Evolver: Update compose UI
-Evolver: trickystore: add SKIP mode to app target picker

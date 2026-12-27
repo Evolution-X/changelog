@@ -1,3 +1,0 @@
-Notable ROM changes 12/06:
-==============================
-Settings: Keep individual hotspot band choices visible

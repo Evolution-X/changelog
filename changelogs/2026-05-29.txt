@@ -1,3 +1,0 @@
-Notable ROM changes 05/29:
-==============================
-extras: Update BCR to Version v3.1

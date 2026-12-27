@@ -1,3 +1,0 @@
-Notable ROM changes 12/07:
-==============================
-renderengine: Render full-screen blur backdrop at half resolution

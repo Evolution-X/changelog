@@ -1,3 +1,0 @@
-Notable ROM changes 08/11:
-==============================
-Evolver: Pulse: Add missing solid wave renderer option

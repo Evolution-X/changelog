@@ -1,4 +1,0 @@
-Notable ROM changes 08/06:
-==============================
-sepolicy: allow bootstat to query health HAL
-sepolicy: Remove neverallow for system server setting boot prop

@@ -1,7 +1,0 @@
-Notable ROM changes 08/25:
-==============================
-Evolver: Only display the clock styles disclaimer once
-Evolver: Adjust clock setting visibility based on selected clock
-Evolver: Hide custom clock color picker preference when not in custom mode
-Evolver: PixelProps/PlayIntegrityFix: consume isCanary, gate canary metadata
-Evolver: Replace Pixel 10 Pro XL spoof profile with Pixel 11 Pro XL

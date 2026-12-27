@@ -1,3 +1,0 @@
-Notable ROM changes 08/24:
-==============================
-fixup!: Settings: Add model based auto depth wallpaper [1/2]

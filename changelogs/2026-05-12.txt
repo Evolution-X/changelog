@@ -1,6 +1,0 @@
-Notable ROM changes 05/12:
-==============================
-Settings: Restore Russian "Media vibration" translation
-Revert "fixup! RU: Google Import translations"
-extras: Update BCR to Version v2.10
-Evolver: Reduce clock opacity min value to 0

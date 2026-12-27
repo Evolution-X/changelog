@@ -1,9 +1,0 @@
-Notable ROM changes 08/16:
-==============================
-ExternalStorageProvider: Conditionally remove SAF restrictions [2/2]
-Settings: add option to enable AOD on charging only [2/2]
-extras: syncing corner radius with SettingsTheme expressive
-extras: ax_blur: blur enhancements from android 17
-extras: sdk: material3: Update Material 3 library to v1.5.0-alpha23
-extras: CP2A bringup
-libsnapshot: Restore dm-snapshot support

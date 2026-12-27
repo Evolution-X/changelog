@@ -1,3 +1,0 @@
-Notable ROM changes 08/28:
-==============================
-Add LG to allowed list

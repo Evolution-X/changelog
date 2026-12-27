@@ -1,4 +1,0 @@
-Notable ROM changes 07/03:
-==============================
-Settings: Fix color state for auto-confirm PIN checkbox
-New translations evolution_strings.xml (Hungarian)

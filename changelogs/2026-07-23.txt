@@ -1,4 +1,0 @@
-Notable ROM changes 07/23:
-==============================
-release: Bump Security String to 2026-08-01
-Evolver: Make ChangelogFragment device and branch aware

@@ -1,5 +1,0 @@
-Notable ROM changes 04/23:
-==============================
-TMP RGB
-Settings: New logo style
-overlay: Update default keyguard affordance setup

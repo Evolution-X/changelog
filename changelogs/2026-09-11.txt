@@ -1,5 +1,0 @@
-Notable ROM changes 09/11:
-==============================
-Port AxionOS GlassBlurFilter to A17 RenderEngine
-telephony: Unfinalize base classes for MTK vendor extensions
-camera: Support legacy Xiaomi single-role tag lookups

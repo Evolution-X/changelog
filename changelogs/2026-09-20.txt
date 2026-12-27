@@ -1,4 +1,0 @@
-Notable ROM changes 09/20:
-==============================
-manifest: Initialize for Evolution X 12.2
-Revert "Revert "Track our packages/modules/Telephony""

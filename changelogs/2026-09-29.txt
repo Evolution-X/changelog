@@ -1,9 +1,0 @@
-Notable ROM changes 09/29:
-==============================
-fonts: Add selectable Oh My Font with SF Arabic
-WifiTrackerLib: Prefer SAE/OWE over PSK/Open in transition-mode pair
-location: gray out mock override toggle until app is selected
-Evolver: Keep PIF spoof flags when saving a fingerprint
-manifest: Initialize for Evolution X 12.2+
-Integrate axfx support into AIDL audio
-audioflinger: Do not allow AxFx effect to be suspended

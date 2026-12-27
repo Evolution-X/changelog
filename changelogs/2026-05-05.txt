@@ -1,4 +1,0 @@
-Notable ROM changes 05/05:
-==============================
-Evolver: TrickyStore: Add keybox revocation status check
-Evolver: Add edge light preview

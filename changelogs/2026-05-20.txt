@@ -1,4 +1,0 @@
-Notable ROM changes 05/20:
-==============================
-config: speed compile applocker
-gms-mosey: Import Mosey vendor blobs

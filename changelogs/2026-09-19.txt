@@ -1,6 +1,0 @@
-Notable ROM changes 09/19:
-==============================
-manifest: Allow excluding prebuilts/rust-toolchain/linux-musl-x86
-config: Reduce surfaceflinger uclamp value
-config: add surfaceflinger boost prop
-extras: ax_blur: scale ratio locked blur

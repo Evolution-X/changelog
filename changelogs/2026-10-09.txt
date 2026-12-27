@@ -1,3 +1,0 @@
-Notable ROM changes 10/09:
-==============================
-Evolver: Recommend only the Pixel 6a for PIF

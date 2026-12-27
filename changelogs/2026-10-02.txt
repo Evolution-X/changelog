@@ -1,6 +1,0 @@
-Notable ROM changes 10/02:
-==============================
-New Crowdin updates (#614)
-Partially Revert "Evolver: Add Settings icon background customization [2/2]"
-words: Ship under the stock handwritten package id
-Keep Binder-dispatched methods in standalone system server jars

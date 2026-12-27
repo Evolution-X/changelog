@@ -1,7 +1,0 @@
-Notable ROM changes 10/08:
-==============================
-Evolver: Add customization for bold clock and period separator
-gms: Update from grizzly CD1A.261005.003
-manifest: Initialize for Evolution X 12.x+
-Settings: Give the About phone logo a K-pop holographic look
-pixel-style: Update Pixel charger from mustang CP2A.260805.005

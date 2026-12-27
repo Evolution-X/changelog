@@ -1,3 +1,0 @@
-Notable ROM changes 08/21:
-==============================
-gms: Update from mustang CP2A.260605.012

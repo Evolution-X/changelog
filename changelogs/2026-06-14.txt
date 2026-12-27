@@ -1,9 +1,0 @@
-Notable ROM changes 06/14:
-==============================
-Evolver: Drop ongoing progress chip
-New Crowdin updates (#29)
-New translations (#150)
-Settings: Hardcode Settings icon color in launcher
-camera: bypass roundBufferDimensionNearest for Y16
-OmniJaws: Improve UI for detail cards
-OmniJaws: Fix hourly forecast card curve

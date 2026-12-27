@@ -1,3 +1,0 @@
-Notable ROM changes 07/24:
-==============================
-pixel-style: Uncomment GPSU related configs

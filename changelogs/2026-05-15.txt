@@ -1,8 +1,0 @@
-Notable ROM changes 05/15:
-==============================
-Revert "Evolver: Allow toggle waveform seekbar [2/2]"
-bootanimation: Update from Pixel 10 series
-Settings: Fix battery widget not updating in real time
-Sandbox: Fixing auth activity lifecycle issues
-themes: Import waveform APKs
-ThemeStore: add support for dynamic media waveform themes

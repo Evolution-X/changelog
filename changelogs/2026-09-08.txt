@@ -1,6 +1,0 @@
-Notable ROM changes 09/08:
-==============================
-Settings: fix satellite logspam
-Disable frame buffer permission enforcements for launcher3 as well
-surfaceflinger: Hookup per fps durations
-gms: pico: Trim non-essential Pixel apps to reduce footprint

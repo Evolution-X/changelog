@@ -1,4 +1,0 @@
-Notable ROM changes 08/19:
-==============================
-Evolver: Clean up lockscreen clock/widget settings and preferences
-Evolver: Dedupe canary fetch pipeline and confirm Play Store data wipe

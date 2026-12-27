@@ -1,9 +1,0 @@
-Notable ROM changes 05/08:
-==============================
-temp update battery styles
-Settings: fix udfps | skip button overlap issue
-Settings: display: gate display engine category on persist prop
-development: greyed-out `Disable HW overlays` option
-Settings: Logo: Add animated RGB glow; use old logo on light theme
-sepolicy: adding usap pool rules
-config: gate display engine category on persist prop

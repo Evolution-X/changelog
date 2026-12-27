@@ -1,8 +1,0 @@
-Notable ROM changes 09/02:
-==============================
-Evolver: TrickyStore: cache offline revocation fallback for network failures
-Evolver: TrickyStore: warn when security patch level is 12+ months stale [2/2]
-qcom: Allow platform_app_36 to access soter HAL
-upgrading force full screen to compose
-Revert "pixel-style: apex: Import com.google.android.webapp"
-overlay: Update default wallpaper from CD1A

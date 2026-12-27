@@ -1,3 +1,0 @@
-Notable ROM changes 08/02:
-==============================
-version: Uprev to 11.10

@@ -1,4 +1,0 @@
-Notable ROM changes 06/09:
-==============================
-Settings: Rewrite kernel version pref to replicate old behavior
-Settings: Tint icons in VolumeSliderPreference

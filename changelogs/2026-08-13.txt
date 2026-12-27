@@ -1,7 +1,0 @@
-Notable ROM changes 08/13:
-==============================
-Evolver: WindowManager: Make Screenshot detection and Screenrecord detection configurable [2/2]
-manifest: Restore legacy msm8996 repositories
-manifest: Temporarily track lineage-23.2 branch for our repos
-Track our packages/modules/Telephony
-overlay: Add SystemUI to location extra packages

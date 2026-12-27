@@ -1,7 +1,0 @@
-Notable ROM changes 09/21:
-==============================
-Evolver: Spoofing: Add reset to defaults
-Evolver: TrickyStore: keybox: fetch attestation roots and revocation list live from Google
-Evolver: Prioritize and pre-select 'a' series devices in PIF picker
-gms: Drop RecorderPrebuilt
-custom_rom_hide: Mirror staged PIF product props

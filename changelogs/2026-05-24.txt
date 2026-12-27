@@ -1,7 +1,0 @@
-Notable ROM changes 05/24:
-==============================
-Evolver: Fix up clock styles previews
-Evolver: Add custom carrier label and location customization [2/2]
-gms-mosey: Lock ExternalSharingService component [1/2]
-Explicitly initialize chrono types in VirtualCameraRenderThread
-Fix Active Array Size calculation logic

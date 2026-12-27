@@ -1,6 +1,0 @@
-Notable ROM changes 09/26:
-==============================
-Evolver: fix attestation root trust for TrickyStore
-config: Switch to SystemUIGoogle for GMS builds
-gms: Bring in VelvetGo for gms_pico
-Bluetooth: accept proprietary L2CAP option 0x7F on config

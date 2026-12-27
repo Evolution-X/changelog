@@ -1,4 +1,0 @@
-Notable ROM changes 06/21:
-==============================
-extras: Update BCR to Version v3.2
-config: Drop memtag props

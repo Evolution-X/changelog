@@ -1,4 +1,0 @@
-Notable ROM changes 08/09:
-==============================
-check_boot_jars: Add Xiaomi's IMS allowlist
-Update Interop fix to be custom UUID based

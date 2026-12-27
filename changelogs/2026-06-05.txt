@@ -1,6 +1,0 @@
-Notable ROM changes 06/05:
-==============================
-config: Spoof BuildFingerprint as Pixel Canary
-overlay: avoiding IME logspam during DPAD events
-Settings: Use color accents for biometrics enroll style
-Settings: gestures: gate navbar button order on Launcher3 as default home

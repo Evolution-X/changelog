@@ -1,7 +1,0 @@
-Notable ROM changes 05/16:
-==============================
-bluetooth: fix DISALLOW_CONFIG_BLUETOOTH blocking settings toggle
-Evolver: TrickyStore: Improve robustness and UX
-Evolver: Bring back status bar brightness control
-Fix BTA_JV_DEF_RFC_MTU calculation for 3DH5
-Fix SCO volume off-by-1 error in HFP absolute volume mapping

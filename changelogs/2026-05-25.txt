@@ -1,6 +1,0 @@
-Notable ROM changes 05/25:
-==============================
-New Crowdin updates (#490)
-Evolver: Add dedicated Pixel props fragment and extract shared Spoofing UI
-sepolicy: declare legacy v1 mosey service endpoint
-sepolicy: allow mosey_server SIOCGIFNAME on netlink_generic_socket

@@ -1,3 +1,0 @@
-Notable ROM changes 07/06:
-==============================
-release: Bump Security String to 2026-07-01

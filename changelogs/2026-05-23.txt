@@ -1,5 +1,0 @@
-Notable ROM changes 05/23:
-==============================
-Settings: Force transparent footer background for UDFPS in SetupWizard
-gms-mosey: Ship initial-package-stopped-states XML
-extras: Update BCR to Version v2.11

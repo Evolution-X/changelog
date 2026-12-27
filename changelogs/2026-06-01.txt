@@ -1,4 +1,0 @@
-Notable ROM changes 06/01:
-==============================
-Evolver: Add partial screenshot action
-sdk: Add partial screenshot action

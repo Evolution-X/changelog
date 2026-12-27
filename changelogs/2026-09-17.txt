@@ -1,8 +1,0 @@
-Notable ROM changes 09/17:
-==============================
-Revert "Settings: adding blur level settings [2/2]"
-extras: Update BCR to Version v3.8
-release: turn on the Android 17 blur features cp2a keeps behind read-only flags
-Revert "release: Enable new ui blur"
-pixel-style: Update from CP3A.260905.009
-Revert "renderengine: port AxionOS GlassBlurFilter to A17"

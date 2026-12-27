@@ -1,3 +1,0 @@
-Notable ROM changes 04/22:
-==============================
-Settings: Refactor hardware info into unified card UI with OTA-backed data

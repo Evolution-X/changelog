@@ -1,5 +1,0 @@
-Notable ROM changes 05/30:
-==============================
-Add L2CAP and A2DP offload coex mechanism for MTK
-strings: Added Russian translation
-Evolver: Miscellaneous: Shared UI infrastructure and multi-screen refactors

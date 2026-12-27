@@ -1,8 +1,0 @@
-Notable ROM changes 05/19:
-==============================
-Evolver: Add Settings icon background customization [2/2]
-Evolver: Bring back status bar brightness control [2/2]
-config: gate display engine category on persist prop [1/2]
-feat: sleep mode deep sleep toggle [2/2]
-Settings: Add Settings icon background customization [1/2]
-Settings: display: gate display engine category on persist prop [2/2]

@@ -1,4 +1,0 @@
-Notable ROM changes 07/10:
-==============================
-config: Uprev to 11.9
-lineage: Introduce a simple program for disabling adb remount overlays

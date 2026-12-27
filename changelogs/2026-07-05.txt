@@ -1,7 +1,0 @@
-Notable ROM changes 07/05:
-==============================
-Revert "manifest: Track custom prebuilts/misc revision"
-manifest: Track libvmmem
-config: Export TARGET_MAX_PAGE_SIZE_SUPPORTED to soong
-config: Exclude prebuilts/misc/protobuf_vendorcompat
-config: Remove deprecated flags

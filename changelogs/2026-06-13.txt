@@ -1,5 +1,0 @@
-Notable ROM changes 06/13:
-==============================
-Evolver: TrickyStore: Fix keybox revocation check always returning VALID
-Increase BINDER_VM_SIZE from 1MB to 4MB
-CameraService: Add OnePlus camera extension support for zoom

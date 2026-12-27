@@ -1,5 +1,0 @@
-Notable ROM changes 07/30:
-==============================
-gms: Update from stallion CP1A.260505.005
-gms: Setup LFS config
-manifest: Initialize for Evolution X 11.x

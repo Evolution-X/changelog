@@ -1,9 +1,0 @@
-Notable ROM changes 05/14:
-==============================
-Updater: fix NPE when update is not found in controller
-Updater: keep local update entry after install until reboot
-ThemeStore: Prioritize active themes
-ThemeStore: fixing scaffold|top app bar issues
-ThemeStore: Add Vietnamese translations
-fixing applocker activity lifecycle issues
-fixing auth activity lifecycle issues

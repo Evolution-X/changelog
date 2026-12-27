@@ -1,4 +1,0 @@
-Notable ROM changes 06/06:
-==============================
-fixup! Settings: Reset tether offload developer setting correctly
-Settings: Use dynamic colors for UDFPS enroll style

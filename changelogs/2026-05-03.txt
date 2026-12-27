@@ -1,4 +1,0 @@
-Notable ROM changes 05/03:
-==============================
-version: Export EVO_BUILD_TYPE as ro.evolution.build.type system property
-Settings: Hardware info: Gate OTA maintainer fetch behind official build type

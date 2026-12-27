@@ -1,4 +1,0 @@
-Notable ROM changes 08/14:
-==============================
-Settings: Double tap to trigger doze [2/2]
-aconfig: Enable enable_qsb_on_hotseat

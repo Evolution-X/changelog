@@ -1,4 +1,0 @@
-Notable ROM changes 06/11:
-==============================
-OmniJaws: Add null checks for forecast entries
-common: Label ro.config.force_multi_window prop

@@ -1,7 +1,0 @@
-Notable ROM changes 07/28:
-==============================
-Evolver: Drop custom fork stuff
-Evolver: Make ChangelogFragment device and branch aware, prioritize CNB for OTA maintainer lookup
-Settings: Drop custom fork stuff
-extras: Replace Accord with Gramophone 1.1.1
-extras: Update BCR to Version v3.5

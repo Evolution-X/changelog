@@ -1,5 +1,0 @@
-Notable ROM changes 05/31:
-==============================
-Evolver: Fix qs quick pulldown
-LineageParts: Add partial screenshot action
-Settings: Blend battery info with new UI

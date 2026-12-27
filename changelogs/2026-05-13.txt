@@ -1,5 +1,0 @@
-Notable ROM changes 05/13:
-==============================
-Evolver: Show dynamic summaries for applicable preferences
-Evolver: Consolidate strings, restructure spoofing, fix stale state bugs
-overlay: Use Dark Shade from Aluminium OS as default wallpaper

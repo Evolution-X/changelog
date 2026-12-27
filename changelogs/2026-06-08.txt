@@ -1,3 +1,0 @@
-Notable ROM changes 06/08:
-==============================
-codec2: Synchronize mParamReflectors updates in the HAL ComponentStore

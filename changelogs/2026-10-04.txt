@@ -1,4 +1,0 @@
-Notable ROM changes 10/04:
-==============================
-Settings: Put the audio codec on the device details page
-Settings: Allow scheduling always on display [2/2]

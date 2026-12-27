@@ -1,3 +1,0 @@
-Notable ROM changes 06/15:
-==============================
-Revert "build: Erase resource-cache upon flashing"

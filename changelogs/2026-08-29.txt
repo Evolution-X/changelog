@@ -1,6 +1,0 @@
-Notable ROM changes 08/29:
-==============================
-Evolver: Add Advanced Reboot toggle for compose powermenu
-Evolver: Clean up and improve pulse prefs
-Evolver: Add support for showing pulse on media controls background [2/2]
-GameSpace: Follow interruption filter for Danmaku notifications

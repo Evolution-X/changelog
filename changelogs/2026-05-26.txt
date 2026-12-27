@@ -1,5 +1,0 @@
-Notable ROM changes 05/26:
-==============================
-Settings: Fix resource not found issue in notification settings
-OmniJaws: Remove more hardcoded strings in UI
-OmniJaws: Tighten valid forecast check in forecast card
