@@ -11,7 +11,9 @@ const SKIP_REPOS = new Set([
   'vendor_certification', 'vendor_pixel-framework'
 ]);
 
-const TRACK_BRANCHES = ['cnb'];
+// Set by the workflow. Commits that SKIP_BRANCH already has are left out.
+const BRANCH = process.env.BRANCH || 'cnb';
+const SKIP_BRANCH = process.env.SKIP_BRANCH || '';
 
 function get(url) {
   return new Promise((resolve, reject) => {
@@ -28,6 +30,22 @@ function get(url) {
       res.on('end', () => {
         try { resolve(JSON.parse(data)); }
         catch { resolve([]); }
+      });
+    }).on('error', reject);
+  });
+}
+
+// Everything the changelog of another branch has listed so far.
+function getSeen(branch) {
+  const url = `https://raw.githubusercontent.com/${ORG}/changelog/${branch}/changelogs/.seen_commits`;
+  return new Promise((resolve, reject) => {
+    let data = '';
+    https.get(url, { headers: { 'User-Agent': 'changelog-bot' } }, res => {
+      res.setEncoding('utf8');
+      res.on('data', c => data += c);
+      res.on('end', () => {
+        if (res.statusCode === 200) resolve(data.split('\n').filter(Boolean));
+        else reject(new Error(`${url}: ${res.statusCode}`));
       });
     }).on('error', reject);
   });
@@ -50,26 +68,16 @@ async function getAllRepos() {
   return repos;
 }
 
-async function getCommits(repo, since, until) {
-  const seen = new Set();
-  const commits = [];
-  for (const branch of TRACK_BRANCHES) {
-    const url =
-      `https://api.github.com/repos/${ORG}/${repo}/commits` +
-      `?sha=${branch}&since=${since}&until=${until}&per_page=100`;
-    const data = await get(url);
-    if (!Array.isArray(data)) continue;
-    for (const c of data) {
-      if (!seen.has(c.sha)) {
-        seen.add(c.sha);
-        commits.push({
-          message: c.commit.message.split('\n')[0].trim(),
-          repo
-        });
-      }
-    }
-  }
-  return commits;
+async function getCommits(repo, branch, since, until) {
+  const url =
+    `https://api.github.com/repos/${ORG}/${repo}/commits` +
+    `?sha=${branch}&since=${since}&until=${until}&per_page=100`;
+  const data = await get(url);
+  if (!Array.isArray(data)) return [];
+  return data.map(c => ({
+    message: c.commit.message.split('\n')[0].trim(),
+    repo
+  }));
 }
 
 async function main() {
@@ -84,7 +92,7 @@ async function main() {
 
   const dateLabel = `${String(until.getUTCMonth() + 1).padStart(2,'0')}/${String(until.getUTCDate()).padStart(2,'0')}`;
 
-  console.log(`Fetching commits from ${sinceStr} to ${untilStr}`);
+  console.log(`Fetching ${BRANCH} commits from ${sinceStr} to ${untilStr}`);
 
   const repos = await getAllRepos();
   console.log(`Found ${repos.length} repos`);
@@ -99,14 +107,21 @@ async function main() {
       : []
   );
 
+  const id = c => `${c.repo}::${c.message}`;
+  const skip = new Set(SKIP_BRANCH ? await getSeen(SKIP_BRANCH) : []);
+
   const allCommits = [];
   for (const repo of repos) {
-    const commits = await getCommits(repo.name, sinceStr, untilStr);
+    const commits = await getCommits(repo.name, BRANCH, sinceStr, untilStr);
+    if (SKIP_BRANCH && commits.length > 0) {
+      // The ones of today may not be in its list yet.
+      const others = await getCommits(repo.name, SKIP_BRANCH, sinceStr, untilStr);
+      others.forEach(c => skip.add(id(c)));
+    }
     for (const c of commits) {
-      const id = `${c.repo}::${c.message}`;
-      if (!seen.has(id)) {
+      if (!seen.has(id(c)) && !skip.has(id(c))) {
         allCommits.push(c);
-        seen.add(id);
+        seen.add(id(c));
       }
     }
     if (commits.length > 0) {

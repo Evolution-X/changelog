@@ -8,10 +8,20 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    # Schedules only run on the default branch, so it takes care of the others too.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - branch: cnb
+          - branch: cnb-q2
+            skip: cnb
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.branch }}
 
       - uses: actions/setup-node@v4
         with:
@@ -20,6 +30,8 @@ jobs:
       - name: Generate changelog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ matrix.branch }}
+          SKIP_BRANCH: ${{ matrix.skip }}
         run: node generate.js
 
       - name: Commit and push
