@@ -2354,3 +2354,12 @@ packages_apps_LineageParts::LineageParts: Clamp the charging limit slider
 bionic::libc: Let crash_dump read the real maps
 bionic::bionic: Don't hide files inside the native app zygote
 vendor_themes::themes: Add Acherus, Hollow, Liv and Pavlova signal and Wi-Fi icons
+packages_apps_Evolver::Evolver: Monet: Keep the wallpaper colors switch on
+packages_providers_MediaProvider::PhotoPicker: Notify cloud provider changes without DB_CLOUD_LOCK
+frameworks_av::ICameraClient: Do not log every preview frame
+frameworks_av::CameraService: Do not crash when vendor camera provider is missing
+frameworks_av::CameraService: Guard current package name with a lock
+frameworks_av::CameraService: Keep tracking all cameras of privileged clients
+frameworks_av::Camera: Zero-initialize face metadata
+frameworks_av::Camera: Add support for preview frame fd
+frameworks_av::Extends "Camera: Skip stream size check for whitelisted apps"
