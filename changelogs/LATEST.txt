@@ -1,11 +1,4 @@
-Notable ROM changes 12/27:
+Notable ROM changes 12/28:
 ==============================
-Evolver: Monet: Keep the wallpaper colors switch on
-PhotoPicker: Notify cloud provider changes without DB_CLOUD_LOCK
-ICameraClient: Do not log every preview frame
-CameraService: Do not crash when vendor camera provider is missing
-CameraService: Guard current package name with a lock
-CameraService: Keep tracking all cameras of privileged clients
-Camera: Zero-initialize face metadata
-Camera: Add support for preview frame fd
-Extends "Camera: Skip stream size check for whitelisted apps"
+SubscriptionManagerService: Keep disabled physical SIMs selectable when eUICC is unavailable
+audiopolicy: Record videos with a connected USB microphone

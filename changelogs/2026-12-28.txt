@@ -1,0 +1,4 @@
+Notable ROM changes 12/28:
+==============================
+SubscriptionManagerService: Keep disabled physical SIMs selectable when eUICC is unavailable
+audiopolicy: Record videos with a connected USB microphone

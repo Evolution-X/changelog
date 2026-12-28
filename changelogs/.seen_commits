@@ -2363,3 +2363,5 @@ frameworks_av::CameraService: Keep tracking all cameras of privileged clients
 frameworks_av::Camera: Zero-initialize face metadata
 frameworks_av::Camera: Add support for preview frame fd
 frameworks_av::Extends "Camera: Skip stream size check for whitelisted apps"
+frameworks_opt_telephony::SubscriptionManagerService: Keep disabled physical SIMs selectable when eUICC is unavailable
+frameworks_av::audiopolicy: Record videos with a connected USB microphone
