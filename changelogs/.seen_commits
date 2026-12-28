@@ -7125,3 +7125,7 @@ vendor_pixel-style::pixel-style: Update props from tegu CP4A.261205.008.B2
 vendor_pixel-style::pixel-style: Update overlays from tegu CP4A.261205.008.B2
 vendor_qcom_opensource_vibrator::VibratorSelector: Include <memory> and <string>
 vendor_themes::themes: Update path and icon packs
+vendor_pixel-style::pixel-style: Use the AOSP titles for the boot dialog
+packages_apps_Settings::Settings: Show the ringtone of SIM 2 with sound vibrations
+frameworks_native::SurfaceFlinger: Show Oplus ADFR panel rates in the refresh rate overlay
+frameworks_native::libgui: Check the slot number in releaseSlot

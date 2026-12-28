@@ -1,0 +1,6 @@
+Notable ROM changes 12/28:
+==============================
+pixel-style: Use the AOSP titles for the boot dialog
+Settings: Show the ringtone of SIM 2 with sound vibrations
+SurfaceFlinger: Show Oplus ADFR panel rates in the refresh rate overlay
+libgui: Check the slot number in releaseSlot
