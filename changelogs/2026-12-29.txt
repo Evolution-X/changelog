@@ -1,0 +1,5 @@
+Notable ROM changes 12/29:
+==============================
+themes: Set repository maintainer to Evolution X
+Settings: Drop default maintainer donation link
+Evolver: about: Drop Joey

@@ -2365,3 +2365,6 @@ frameworks_av::Camera: Add support for preview frame fd
 frameworks_av::Extends "Camera: Skip stream size check for whitelisted apps"
 frameworks_opt_telephony::SubscriptionManagerService: Keep disabled physical SIMs selectable when eUICC is unavailable
 frameworks_av::audiopolicy: Record videos with a connected USB microphone
+vendor_themes::themes: Set repository maintainer to Evolution X
+packages_apps_Settings::Settings: Drop default maintainer donation link
+packages_apps_Evolver::Evolver: about: Drop Joey

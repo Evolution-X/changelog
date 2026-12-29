@@ -1,4 +1,5 @@
-Notable ROM changes 12/28:
+Notable ROM changes 12/29:
 ==============================
-SubscriptionManagerService: Keep disabled physical SIMs selectable when eUICC is unavailable
-audiopolicy: Record videos with a connected USB microphone
+themes: Set repository maintainer to Evolution X
+Settings: Drop default maintainer donation link
+Evolver: about: Drop Joey
